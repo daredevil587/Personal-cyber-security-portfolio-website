@@ -1,10 +1,4 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from "vite";
 
-export default defineConfig({
-  plugins: [react()],
-  base: './',
-  build: {
-    outDir: 'dist',
-  }
-})
+// Relative paths, because GitHub Pages serves the site from a sub-folder.
+export default defineConfig({ base: "./" });
