@@ -1,13 +1,231 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Uttam Yadav — Cyber Security Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Uttam Yadav, cyber security student and developer in London</title>
+    <meta name="description" content="Try a phishing detector in your browser, and see the security and software projects Uttam Yadav has built. Final-year BSc Cyber Security and Networks, University of East London." />
+    <link rel="canonical" href="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f5b21a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Uttam Yadav: security tools that show their working" />
+    <meta property="og:description" content="Try a phishing detector in your browser, and see how the projects behind it were built." />
+    <meta property="og:url" content="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/" />
+    <meta property="og:image" content="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/img/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <a class="skip" href="#projects">Skip to projects</a>
+
+    <header class="hero">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="nav-name" href="#top">Uttam Yadav</a>
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#labs">Lab work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-cv" href="./Uttam-Yadav-CV.pdf">CV (PDF)</a></li>
+        </ul>
+      </nav>
+
+      <div class="wrap intro" id="top">
+        <h1>Security tools that show their working</h1>
+        <p>I’m Uttam Yadav, a final-year cyber security student at the University of East London. I build software, test it, and write down where it falls short. Start with this one: it reads an email and tells you why it might be a scam.</p>
+      </div>
+
+      <section class="checker wrap" aria-label="Phishing checker demo">
+        <div class="picker" role="group" aria-label="Choose an email to check"></div>
+
+        <div class="desk">
+          <div class="sheet">
+            <div class="reading">
+              <p class="field"><span>From</span> <b data-show="sender"><mark class="sender">PayPal &lt;security@paypa1.com&gt;</mark></b></p>
+              <p class="field"><span>Subject</span> <b data-show="subject"><mark class="words">Urgent</mark>: <mark class="words">verify your account</mark></b></p>
+              <p class="message" data-show="body">Your <mark class="words">account has been limited</mark>. <mark class="words">Verify your account</mark> <mark class="words">immediately</mark> at <mark class="link">http://paypal.com.secure-login.example/verify</mark> or it <mark class="words">will be closed</mark>.</p>
+              <p class="note">Look at the sender again. The last letter of “paypal” is the number 1.</p>
+            </div>
+            <form class="writing" hidden>
+              <label>From <input name="sender" autocomplete="off" placeholder="Name &lt;name@company.com&gt;" /></label>
+              <label>Subject <input name="subject" autocomplete="off" /></label>
+              <label>Message, including any links <textarea name="body" rows="5"></textarea></label>
+            </form>
+          </div>
+
+          <div class="result" data-level="high">
+            <p class="verdict" role="status"><strong class="score">100</strong><span class="verdict-text"><b>Likely phishing</b> Score out of 100</span></p>
+            <ul class="reasons">
+              <li class="sender">Sender pretends to be PayPal: paypa1.com</li>
+              <li class="words">Urgent language: “urgent”, “immediately”</li>
+              <li class="words">Threat about an account: “account has been limited”, “will be closed”</li>
+              <li class="words">Asks for login or personal details: “verify your account”</li>
+              <li class="link">Link to paypal.com.secure-login.example is not encrypted</li>
+              <li class="link">Link pretends to be PayPal: paypal.com.secure-login.example</li>
+              <li class="model">The trained model rates the wording over 99% likely to be phishing</li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">This runs inside your browser. Nothing you type is sent anywhere.</p>
+      </section>
+    </header>
+
+    <main>
+      <section class="wrap projects" id="projects">
+        <h2>Projects</h2>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>Phishing detector</h3>
+            <p>The checker above, in its original Python form. It mixes clear rules with a model trained on 31,388 real emails, then explains every point it adds.</p>
+            <p>The first version learned from 8 sentences and was scored on the same 8, so its accuracy meant nothing. The current one is tested only on emails it has never seen.</p>
+            <p class="stack">Python, scikit-learn, Streamlit, JavaScript</p>
+            <p class="links"><a href="https://github.com/daredevil587/ai-soc-phishing-detector">Source code</a> <a href="https://github.com/daredevil587/ai-soc-phishing-detector#results">Results and limits</a></p>
+          </div>
+          <figure class="tally">
+            <div class="bar-row">
+              <p><b>903 of 917</b> phishing emails flagged</p>
+              <div class="bar"><span style="width: 98.5%"></span></div>
+            </div>
+            <div class="bar-row">
+              <p><b>15 of 6,930</b> real emails flagged by mistake</p>
+              <div class="bar"><span style="width: 0.22%"></span></div>
+            </div>
+            <div class="bar-row">
+              <p><b>344 of 371</b> newer phishing emails caught by a model that had only seen older ones</p>
+              <div class="bar"><span style="width: 92.7%"></span></div>
+            </div>
+            <figcaption>The weak spot: its examples of real mail are mostly from 2000 to 2008, so modern account alerts can score too high.</figcaption>
+          </figure>
+        </article>
+
+        <article class="project flip">
+          <div class="project-text">
+            <h3>GeneriQ</h3>
+            <p>Compares what UK pharmacies charge for the same product and suggests cheaper generics. I’m from Nepal, and I’ve seen what happens when people can’t afford medicine.</p>
+            <p>You can search 38,924 products. 3,305 have a retail price so far, and 399 can be compared across two or more pharmacies. Growing that last number is the next job.</p>
+            <p>Early test data held estimated prices that looked just like real ones. Every price query now leaves them out, and tests run the site’s own queries to prove it.</p>
+            <p class="stack">Next.js, TypeScript, PostgreSQL, Cloudflare D1</p>
+            <p class="links"><a href="https://github.com/daredevil587/generiq">Source code</a></p>
+          </div>
+          <figure>
+            <img src="./img/generiq-prices.webp" width="1298" height="780" loading="lazy" alt="GeneriQ comparing one iron supplement: £15.49 at Holland and Barrett, £18.29 at Chemist4U and £25.30 at LloydsPharmacy" />
+            <figcaption>One iron supplement at three pharmacies, with prices collected on 7 June 2026. The public demo is offline while the site moves to a new host.</figcaption>
+          </figure>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>DocPrivacy Tools</h3>
+            <p>Sixteen PDF and image tools that work inside the browser, so your documents are never uploaded to a server.</p>
+            <p>A black box drawn over PDF text leaves the words underneath, ready to copy. The redaction tool turns each redacted page into a flat image, so the hidden text is gone.</p>
+            <p class="stack">Astro, React, TypeScript, pdf-lib, PDF.js</p>
+            <p class="links"><a href="https://daredevil587.github.io/web-document-tools/">Use the tools</a> <a href="https://github.com/daredevil587/web-document-tools">Source code</a></p>
+          </div>
+          <figure>
+            <img src="./img/docprivacy-redact.webp" width="1300" height="758" loading="lazy" alt="The DocPrivacy redaction tool, with a box to drop a PDF into" />
+          </figure>
+        </article>
+
+        <h3 class="more">Smaller builds</h3>
+        <ul class="rows">
+          <li>
+            <b>NexaCloud risk register</b>
+            <p>Scores ten cloud risks for a fictional company, maps them to NIST SP 800-53 controls, and exports them to CSV and Excel.</p>
+            <p class="links"><a href="https://github.com/daredevil587/nexacloud-grc-project">Source code</a></p>
+          </li>
+          <li>
+            <b>Maze Escape</b>
+            <p>A browser game that builds a new maze each time and adjusts the difficulty to how well you play.</p>
+            <p class="links"><a href="https://daredevil587.github.io/Maze-Escape/">Play it</a> <a href="https://github.com/daredevil587/Maze-Escape">Source code</a></p>
+          </li>
+          <li>
+            <b>Hey Marta</b>
+            <p>A music player for your own files that listens for voice commands and needs no server.</p>
+            <p class="links"><a href="https://daredevil587.github.io/hey-marta/">Open it</a> <a href="https://github.com/daredevil587/hey-marta">Source code</a></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="labs" id="labs">
+        <div class="wrap">
+          <h2>Lab work</h2>
+          <ul class="rows">
+            <li><b>Windows network</b><p>Built a Windows Server and client setup in VMware with Active Directory, DNS, DHCP and user permissions, then fixed the problems that stopped clients joining.</p></li>
+            <li><b>Network design</b><p>Planned and configured a six-subnet network in Cisco Packet Tracer with VLSM, DHCP and RIPv2.</p></li>
+            <li><b>Security monitoring</b><p>Investigated events in Splunk, read packet captures in Wireshark and Tshark, and wrote Snort rules for SSH and ICMP traffic.</p></li>
+            <li><b>Vulnerability assessment</b><p>Scanned hosts with Nmap and OpenVAS, then checked the evidence behind each finding before ranking what to fix first.</p></li>
+            <li><b>Payment database</b><p>Designed a relational database in Microsoft SQL Server and connected it to a VB.NET application.</p></li>
+            <li><b>Linux administration</b><p>Wrote a menu-driven Bash tool for everyday user management.</p></li>
+            <li>
+              <b>Path traversal</b>
+              <div>
+                <p>Solved four PortSwigger labs with Burp Suite, each with a stronger filter than the last.</p>
+                <details>
+                  <summary>See how each filter was beaten</summary>
+                  <ol>
+                    <li><b>No filter.</b> Adding <code>../../../etc/passwd</code> to the filename read a file outside the website’s folder.</li>
+                    <li><b>Blocks “../”.</b> An absolute path, <code>/etc/passwd</code>, needs no dots at all.</li>
+                    <li><b>Removes “../” once.</b> After <code>....//</code> is cleaned a single time, <code>../</code> is what remains.</li>
+                    <li><b>Checks, then decodes.</b> Double encoding the slash as <code>%252f</code> hides it until after the check.</li>
+                  </ol>
+                  <p>The fix for all four is the same: work out the final path first, then confirm it is still inside the allowed folder.</p>
+                </details>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="wrap experience" id="experience">
+        <h2>Experience</h2>
+        <div class="columns">
+          <div>
+            <h3>Work</h3>
+            <ul class="timeline">
+              <li><b>Team Member, Wingstop</b><span>April 2026 to now, London</span><p>Service, orders and kitchen support through late Friday and Saturday peaks. Named Employee of the Month.</p></li>
+              <li><b>Crew Member, Sides</b><span>April 2025 to April 2026, London</span><p>Handled 60 to 80 orders a day accurately, working 20 hours a week alongside full-time study.</p></li>
+            </ul>
+            <h3>Education</h3>
+            <ul class="timeline">
+              <li><b>BSc (Hons) Cyber Security and Networks</b><span>University of East London, January 2025 to July 2027</span></li>
+              <li><b>+2 Computer Science</b><span>National Infotech Secondary School, Nepal, 2021 to 2023</span></li>
+            </ul>
+          </div>
+          <div>
+            <img class="photo" src="./img/uttam-yadav.webp" width="520" height="594" loading="lazy" alt="Uttam Yadav in London at night" />
+            <h3>Award</h3>
+            <p>Award of Excellence for idea pitching at the UEL Computing Society AI Build-a-Thon, April 2026.</p>
+            <h3>Courses completed</h3>
+            <ul class="plain">
+              <li><a href="https://tryhackme.com/certificate/THM-SBWU2IRKK5">TryHackMe Pre Security</a>, and more than 80 practice rooms in total</li>
+              <li>Cisco Python Essentials 1 and 2</li>
+              <li>Forage job simulations: Deloitte Cyber, Deloitte Data Analytics, AIG Shields Up, JPMorgan Investment Banking</li>
+            </ul>
+            <h3>Studying now</h3>
+            <ul class="plain">
+              <li>ISC2 Certified in Cybersecurity</li>
+              <li>Google Cybersecurity Professional Certificate</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="wrap">
+        <h2>Looking for a graduate role or internship from summer 2027</h2>
+        <p>Cyber security or software engineering, based in London.</p>
+        <ul>
+          <li><a class="email" href="mailto:yadavuttam5788@gmail.com">yadavuttam5788@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/uttam-yadav-a38200237">LinkedIn</a></li>
+          <li><a href="https://github.com/daredevil587">GitHub</a></li>
+          <li><a href="https://tryhackme.com/p/yadavuttam5788">TryHackMe</a></li>
+          <li><a href="./Uttam-Yadav-CV.pdf">CV (PDF)</a></li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,191 +1,120 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uttam Yadav — CV</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      font-size: 8.8pt;
-      line-height: 1.24;
-      color: #172033;
-      background: #fff;
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 25px 32px;
-    }
-    a { color: inherit; text-decoration: none; }
-    .print-note { margin-bottom: 12px; text-align: center; color: #6b7280; font-size: 8pt; font-style: italic; }
-    .header {
-      display: flex;
-      justify-content: space-between;
-      gap: 24px;
-      border-bottom: 2px solid #172033;
-      padding-bottom: 7px;
-      margin-bottom: 7px;
-    }
-    .name { font-size: 22pt; line-height: 1; font-weight: 800; letter-spacing: -0.5px; }
-    .headline { margin-top: 3px; color: #334155; font-size: 8.8pt; font-weight: 600; }
-    .contact { text-align: right; font-size: 8pt; line-height: 1.35; color: #374151; }
-    .section { margin-bottom: 6px; }
-    .section-title {
-      margin-bottom: 3px;
-      padding-bottom: 2px;
-      border-bottom: 1px solid #cbd5e1;
-      color: #0f3b6d;
-      font-size: 8.4pt;
-      font-weight: 800;
-      letter-spacing: 1.25px;
-      text-transform: uppercase;
-    }
-    .summary { font-size: 8.55pt; }
-    .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; row-gap: 1px; }
-    .skill-row { font-size: 8.1pt; }
-    .skill-label { font-weight: 700; color: #24364b; }
-    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; }
-    .project { break-inside: avoid; }
-    .project-title { font-size: 8.4pt; font-weight: 750; }
-    .project-stack { color: #475569; font-size: 7.7pt; font-weight: 600; }
-    .project p { margin-top: 1px; font-size: 7.9pt; color: #283548; }
-    .entry { margin-bottom: 4px; break-inside: avoid; }
-    .entry-header { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
-    .entry-title { font-size: 8.6pt; font-weight: 750; }
-    .entry-date { color: #475569; white-space: nowrap; font-size: 7.8pt; }
-    .entry-org { color: #475569; font-size: 7.9pt; margin-bottom: 1px; }
-    ul { margin: 1px 0 0 15px; }
-    li { margin-bottom: 0; font-size: 8pt; }
-    .compact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
-    .award-title { font-size: 8.3pt; font-weight: 750; }
-    .award-org { color: #475569; font-size: 7.8pt; }
-    .footer-line { font-size: 7.9pt; color: #283548; }
-    @media print {
-      body { max-width: none; padding: 0; }
-      .print-note { display: none; }
-      @page { size: A4; margin: 8mm 11mm; }
-    }
-    @media (max-width: 650px) {
-      body { padding: 20px; }
-      .header { flex-direction: column; gap: 8px; }
-      .contact { text-align: left; }
-      .skills, .projects, .compact-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uttam Yadav CV</title>
+<link rel="canonical" href="./Uttam-Yadav-CV.pdf">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 10.5pt/1.4 Arial, "Liberation Sans", Helvetica, sans-serif; color: #17211f; max-width: 820px; margin: 0 auto; padding: 32px; }
+  a { color: inherit; }
+  h1 { font-size: 24pt; line-height: 1.1; color: #10302a; }
+  .role { font-size: 12pt; margin-top: 3pt; }
+  .contact { margin-top: 5pt; }
+  .contact a { margin-right: 12pt; white-space: nowrap; }
+  h2 { font-size: 13pt; color: #10302a; border-bottom: 1.5pt solid #f5b21a; padding-bottom: 2pt; margin: 13pt 0 6pt; break-after: avoid; }
+  .entry { margin-bottom: 8pt; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; gap: 12pt; }
+  .head b { font-size: 11pt; }
+  .head span { white-space: nowrap; color: #43544f; }
+  .sub { color: #43544f; }
+  ul { margin: 2pt 0 0 14pt; }
+  li { margin-top: 1.5pt; }
+  .skills { break-inside: avoid; display: grid; grid-template-columns: 100pt 1fr; gap: 2.5pt 8pt; }
+  .skills dt { font-weight: bold; }
+  @page { size: A4; margin: 14mm 15mm; }
+  @media print { body { padding: 0; max-width: none; } }
+  @media (max-width: 600px) { .head, .skills { display: block; } .skills dd { margin-bottom: 5pt; } }
+</style>
 </head>
 <body>
-  <p class="print-note">Use Ctrl+P and choose “Save as PDF” for a clean one-page copy.</p>
+<header>
+  <h1>Uttam Yadav</h1>
+  <p class="role">Final-year Cyber Security and Networks student, graduating July 2027</p>
+  <p class="contact">London, UK &nbsp; 07771 844 582 &nbsp; <a href="mailto:yadavuttam5788@gmail.com">yadavuttam5788@gmail.com</a><br>
+  <a href="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/">Portfolio with live demo</a> <a href="https://github.com/daredevil587">github.com/daredevil587</a> <a href="https://www.linkedin.com/in/uttam-yadav-a38200237">linkedin.com/in/uttam-yadav-a38200237</a></p>
+</header>
 
-  <header class="header">
-    <div>
-      <h1 class="name">Uttam Yadav</h1>
-      <p class="headline">Cyber Security &amp; Networks Student | Security Operations | Infrastructure &amp; Cloud</p>
-    </div>
-    <div class="contact">
-      London, United Kingdom · 07771 844 582<br>
-      <a href="mailto:yadavuttam587@gmail.com">yadavuttam587@gmail.com</a><br>
-      <a href="https://www.linkedin.com/in/uttam-yadav-a38200237">linkedin.com/in/uttam-yadav-a38200237</a><br>
-      <a href="https://github.com/daredevil587">github.com/daredevil587</a>
-    </div>
-  </header>
+<h2>Profile</h2>
+<p>Cyber security student who builds and tests software. Practical experience in Python, TypeScript and SQL projects, security monitoring, vulnerability assessment, networking, and Windows and Linux administration, alongside customer-facing work in busy restaurants. Looking for a graduate role or internship in cyber security or software engineering.</p>
 
-  <section class="section">
-    <h2 class="section-title">Profile</h2>
-    <p class="summary">
-      Final-year BSc (Hons) Cyber Security and Networks student with practical experience across Windows Server, Linux, networking, security monitoring, vulnerability assessment, databases, and technical troubleshooting. Hands-on experience with SIEM, packet analysis, Python and PowerShell automation, and infrastructure labs, alongside customer-facing work in fast-paced environments. Interested in cybersecurity, cloud security, infrastructure, and technical engineering roles.
-    </p>
-  </section>
+<h2>Projects</h2>
+<div class="entry">
+  <div class="head"><b>Phishing detector</b><span>Python, scikit-learn, Streamlit, JavaScript</span></div>
+  <ul>
+    <li>Scores emails from 0 to 100 by combining explainable rules with a model trained on 31,388 real emails, and lists the reasons for every score.</li>
+    <li>Flagged 903 of 917 phishing emails in a separate test set, with 15 false alarms across 6,930 legitimate emails.</li>
+    <li>Covered by automated tests on GitHub, with a browser version on the portfolio site.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="head"><b>GeneriQ, medicine price comparison</b><span>Next.js, TypeScript, PostgreSQL, Cloudflare D1</span></div>
+  <ul>
+    <li>Searches 38,924 UK medicines and health products, and compares retail prices, NHS prescription charges and cheaper generics.</li>
+    <li>Improved data quality by merging duplicate pharmacies, correcting ingredient matching and excluding unverified prices.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="head"><b>DocPrivacy Tools</b><span>Astro, React, TypeScript, pdf-lib</span></div>
+  <ul>
+    <li>Sixteen PDF and image tools that run in the browser, so documents are never uploaded to a server.</li>
+    <li>Redaction flattens each affected page into an image, so hidden text cannot be copied back out.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="head"><b>NexaCloud risk register</b><span>Python, NIST SP 800-53</span></div>
+  <ul><li>Scores ten cloud security risks for a fictional company, maps them to controls, and exports CSV and Excel reports.</li></ul>
+</div>
 
-  <section class="section">
-    <h2 class="section-title">Technical Skills</h2>
-    <div class="skills">
-      <p class="skill-row"><span class="skill-label">Infrastructure:</span> Windows 10/11, Windows Server 2019/2022, Linux, Active Directory, VMware, Docker</p>
-      <p class="skill-row"><span class="skill-label">Networking:</span> TCP/IP, DNS, DHCP, routing, switching, VLANs, firewalls, VPN concepts</p>
-      <p class="skill-row"><span class="skill-label">Security Operations:</span> Splunk/SIEM, SPL, alert triage, event logs, incident response, phishing analysis</p>
-      <p class="skill-row"><span class="skill-label">Security Tools:</span> Wireshark, Tshark, Snort, Nmap, OpenVAS, Burp Suite</p>
-      <p class="skill-row"><span class="skill-label">Development:</span> Python, PowerShell, Bash, JavaScript, TypeScript, Next.js, React, Astro, Node.js</p>
-      <p class="skill-row"><span class="skill-label">Data &amp; Cloud:</span> SQL Server, PostgreSQL, AWS fundamentals, Railway, Cloudflare, NIST SP 800-53, GRC</p>
-    </div>
-  </section>
+<h2>Security and infrastructure labs</h2>
+<ul>
+  <li>Built a Windows Server network in VMware with Active Directory, DNS, DHCP and user permissions.</li>
+  <li>Investigated events in Splunk, analysed packet captures in Wireshark and Tshark, and wrote Snort detection rules.</li>
+  <li>Scanned hosts with Nmap and OpenVAS, checked the evidence behind findings, and ranked what to fix first.</li>
+  <li>Solved four PortSwigger path traversal labs with Burp Suite.</li>
+</ul>
 
-  <section class="section">
-    <h2 class="section-title">Selected Projects</h2>
-    <div class="projects">
-      <article class="project">
-        <h3 class="project-title">AI SOC Phishing Detector <span class="project-stack">· Python, Scikit-learn, Streamlit</span></h3>
-        <p>Analyses sender, language, links, and spoofing indicators; combines rule and ML scoring into explainable 0–100 risk reports.</p>
-      </article>
-      <article class="project">
-        <h3 class="project-title">GeneriQ <span class="project-stack">· Next.js, TypeScript, PostgreSQL</span></h3>
-        <p>Medicine search and price platform covering 38,000+ records; improved scraper performance, connection pooling, and data quality.</p>
-      </article>
-      <article class="project">
-        <h3 class="project-title">NexaCloud GRC Risk Register <span class="project-stack">· Python, NIST SP 800-53</span></h3>
-        <p>Scores and prioritises cloud risks, maps controls, and exports structured CSV and colour-coded Excel remediation reports.</p>
-      </article>
-      <article class="project">
-        <h3 class="project-title">Windows Server &amp; Security Labs <span class="project-stack">· AD, Splunk, Snort, OpenVAS</span></h3>
-        <p>Built DNS/DHCP client-server infrastructure; investigated SIEM and PCAP evidence, wrote IDS rules, and prioritised scan findings.</p>
-      </article>
-    </div>
-  </section>
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Development</dt><dd>Python, TypeScript, JavaScript, SQL, Bash, PowerShell, React, Next.js, Astro, Node.js, Git</dd>
+  <dt>Security</dt><dd>Splunk, Wireshark, Tshark, Snort, Nmap, OpenVAS, Burp Suite, phishing analysis, incident response</dd>
+  <dt>Infrastructure</dt><dd>Windows Server 2019/2022, Active Directory, Linux, VMware, Docker fundamentals</dd>
+  <dt>Networking</dt><dd>TCP/IP, DNS, DHCP, VLANs, VLSM, routing, switching, firewalls</dd>
+  <dt>Data and cloud</dt><dd>PostgreSQL, SQL Server, Cloudflare, AWS fundamentals, NIST SP 800-53</dd>
+</dl>
 
-  <section class="section">
-    <h2 class="section-title">Experience</h2>
-    <article class="entry">
-      <div class="entry-header">
-        <h3 class="entry-title">Team Member — Wingstop Restaurants Inc.</h3>
-        <span class="entry-date">Apr 2026 – Present</span>
-      </div>
-      <div class="entry-org">London Area, United Kingdom</div>
-      <ul>
-        <li>Prioritise multiple requests, resolve operational issues, and maintain accuracy in a high-volume environment.</li>
-        <li>Communicate clearly with colleagues and customers; recognised as Employee of the Month for reliability and teamwork.</li>
-      </ul>
-    </article>
-    <article class="entry">
-      <div class="entry-header">
-        <h3 class="entry-title">Crew Member — Sides</h3>
-        <span class="entry-date">Apr 2025 – Apr 2026</span>
-      </div>
-      <div class="entry-org">London Area, United Kingdom</div>
-      <ul>
-        <li>Maintained accuracy across 60–80+ daily orders and contributed to process changes reducing average wait times by 10–15%.</li>
-        <li>Balanced 20 weekly work hours with full-time study while collaborating within a diverse 8–12 person team.</li>
-      </ul>
-    </article>
-  </section>
+<h2>Experience</h2>
+<div class="entry">
+  <div class="head"><b>Team Member, Wingstop</b><span>April 2026 to present</span></div>
+  <p class="sub">London</p>
+  <ul>
+    <li>Prioritise multiple requests, resolve operational issues and keep orders accurate in a high-volume restaurant.</li>
+    <li>Named Employee of the Month for reliability and teamwork.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="head"><b>Crew Member, Sides</b><span>April 2025 to April 2026</span></div>
+  <p class="sub">London</p>
+  <ul>
+    <li>Kept 60 to 80 daily orders accurate, and contributed to process changes that cut average waiting times by 10 to 15%.</li>
+    <li>Worked 20 hours a week alongside full-time study, in a team of 8 to 12 people.</li>
+  </ul>
+</div>
 
-  <section class="section">
-    <h2 class="section-title">Awards &amp; Hackathons</h2>
-    <div class="compact-grid">
-      <div>
-        <p class="award-title">Award of Excellence — Idea Pitching Track (2026)</p>
-        <p class="award-org">UEL Computing Society AI Build-a-Thon · Originality, problem-solving, AI-assisted mock-ups, and presentation.</p>
-      </div>
-      <div>
-        <p class="award-title">Employee of the Month</p>
-        <p class="award-org">Wingstop Restaurants Inc. · Reliability, teamwork, and performance.</p>
-      </div>
-    </div>
-  </section>
+<h2>Education</h2>
+<div class="entry">
+  <div class="head"><b>BSc (Hons) Cyber Security and Networks, University of East London</b><span>January 2025 to July 2027</span></div>
+  <p>Modules include Cybersecurity, Systems Administration, Data Communications and Networks, Database Systems, Enterprise Architecture and Cloud Computing, Business Continuity, and Project Management.</p>
+</div>
 
-  <section class="section">
-    <h2 class="section-title">Education</h2>
-    <div class="entry">
-      <div class="entry-header">
-        <h3 class="entry-title">BSc (Hons) Cyber Security and Networks — University of East London</h3>
-        <span class="entry-date">Jan 2025 – Jul 2027</span>
-      </div>
-      <p class="footer-line">Relevant study: Cybersecurity, Systems Administration, Data Communications &amp; Networks, Database Systems, Enterprise Architecture &amp; Cloud Computing, Business Continuity, and Project Management.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <h2 class="section-title">Certifications &amp; Development</h2>
-    <p class="footer-line">
-      TryHackMe Cyber Security 101 (80+ rooms) · Cisco Python Essentials 1 &amp; 2 · Deloitte Cyber/Data Simulations · AIG Shields Up · JPMorgan Virtual Experience · Google Cybersecurity coursework · AWS Summit and Tech Show London 2026 · ISC2 CC (in progress)
-    </p>
-  </section>
+<h2>Awards and courses</h2>
+<ul>
+  <li>Award of Excellence, idea pitching, UEL Computing Society AI Build-a-Thon, April 2026</li>
+  <li>TryHackMe Pre Security certificate, with more than 80 practice rooms completed</li>
+  <li>Cisco Python Essentials 1 and 2</li>
+  <li>Forage job simulations: Deloitte Cyber, Deloitte Data Analytics, AIG Shields Up, JPMorgan Investment Banking</li>
+  <li>In progress: ISC2 Certified in Cybersecurity, Google Cybersecurity Professional Certificate</li>
+</ul>
 </body>
 </html>

@@ -1,0 +1,158 @@
+[
+  {
+    "email": {
+      "sender": "PayPal <security@paypa1.com>",
+      "subject": "Urgent: verify your account",
+      "body": "Your account has been limited. Verify your account immediately at http://paypal.com.secure-login.example/verify or it will be closed.",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 100,
+      "ruleScore": 100,
+      "modelScore": 60
+    }
+  },
+  {
+    "email": {
+      "sender": "Document Centre <share@files.example>",
+      "subject": "Document shared with you",
+      "body": "Please view the document and sign in to continue: https://google.com:443@evil.example/login",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 87,
+      "ruleScore": 30,
+      "modelScore": 57
+    }
+  },
+  {
+    "email": {
+      "sender": "Google <no-reply@accounts.google.com>",
+      "subject": "Security alert",
+      "body": "We noticed a new sign-in to your Google Account on a Windows device. If this was you, you don't need to do anything. https://myaccount.google.com/notifications",
+      "dmarcPass": true
+    },
+    "expected": {
+      "score": 18,
+      "ruleScore": 0,
+      "modelScore": 48
+    }
+  },
+  {
+    "email": {
+      "sender": "Royal Mail <info@parcel-fees.example>",
+      "subject": "Parcel held",
+      "body": "Your parcel is held. Pay the 1.99 fee to release your delivery: https://parcel-fees.example/pay",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 19,
+      "ruleScore": 0,
+      "modelScore": 19
+    }
+  },
+  {
+    "email": {
+      "sender": "Microsoft 365 <admin@mail-365.example>",
+      "subject": "Password expires today",
+      "body": "Your password expires today. Click here to keep the same password and validate your mailbox: https://bit.ly/example",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 100,
+      "ruleScore": 60,
+      "modelScore": 59
+    }
+  },
+  {
+    "email": {
+      "sender": "sam@student.example",
+      "subject": "Lunch tomorrow?",
+      "body": "See you at 1pm in the canteen. Bring the notes from the networks lecture.",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 0,
+      "ruleScore": 0,
+      "modelScore": 0
+    }
+  },
+  {
+    "email": {
+      "sender": "",
+      "subject": "",
+      "body": "",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 0,
+      "ruleScore": 0,
+      "modelScore": 0
+    }
+  },
+  {
+    "email": {
+      "sender": "\"HMRC Refunds\" <tax@refund-hmrc.example>",
+      "subject": "Final notice",
+      "body": "You are due a refund of 412.50. Confirm your identity within 24 hours: https://192.168.4.20/refund and https://www.gov.uk",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 100,
+      "ruleScore": 100,
+      "modelScore": 56
+    }
+  },
+  {
+    "email": {
+      "sender": "billing@arnazon.co.uk",
+      "subject": "Invoice",
+      "body": "Payment by bank transfer. Payment payment. http://news.example/a http://news.example/b <b>hello</b> someone@mail.example",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 100,
+      "ruleScore": 50,
+      "modelScore": 60
+    }
+  },
+  {
+    "email": {
+      "sender": "Someone <x@gmail.com>",
+      "subject": "Hi",
+      "body": "Please verify your account",
+      "dmarcPass": true
+    },
+    "expected": {
+      "score": 80,
+      "ruleScore": 20,
+      "modelScore": 60
+    }
+  },
+  {
+    "email": {
+      "sender": "Google <x@gmail.com>",
+      "subject": "Hi",
+      "body": "constructor prototype toString meeting on Tuesday www.example.org/x",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 25,
+      "ruleScore": 25,
+      "modelScore": 0
+    }
+  },
+  {
+    "email": {
+      "sender": "netfllx@netfllx.com",
+      "subject": "Update your payment",
+      "body": "Unusual activity. Update your payment at https://xn--ntflix-9ua.example/ now",
+      "dmarcPass": false
+    },
+    "expected": {
+      "score": 100,
+      "ruleScore": 100,
+      "modelScore": 59
+    }
+  }
+]
