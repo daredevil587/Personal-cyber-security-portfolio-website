@@ -39,7 +39,7 @@ nav a:hover,.textlink:hover,.foot a:hover,.mail:hover {text-decoration:underline
 .btn:hover {transform:translateY(-2px);background:#27624e}
 .secondary:hover {background:#e5efe4}
 .menu {display:none}
-.hero {display:grid;grid-template-columns:58% 42%;align-items:center;padding:clamp(48px,5vw,74px) 0}
+.hero {display:grid;grid-template-columns:58% 42%;align-items:center;padding:clamp(22px,4vw,52px) 0}
 .available,small,figcaption {font-weight:700;letter-spacing:.105em;text-transform:uppercase;font-size:12px;color:var(--accent)}
 .available {gap:12px}
 i {display:inline-block;width:8px;height:8px;border-radius:50%;background:#388455;box-shadow:0 0 0 5px #ddebdc;margin:0 4px}
@@ -53,13 +53,20 @@ em {display:block;font:italic 410 1.12em/1.45 var(--serif);letter-spacing:-.035e
 .social {gap:18px;margin-left:12px;border-left:1px solid #c2cec4;padding-left:24px}
 .social a {display:flex;font-size:19px}
 .social a:hover {color:var(--accent)}
-.art {display:grid;place-items:center;position:relative}
-.art:before {content:"";position:absolute;inset:0 -10%;background:radial-gradient(#7b9882 1px,transparent 1.2px) center / 17px 17px;mask-image:radial-gradient(ellipse,#0009 42%,transparent 73%)}
-.portrait {width:min(89%,410px);aspect-ratio:1;position:relative}
-.photo {position:absolute;inset:6%;border-radius:50%;overflow:hidden;background:#e1e8de}
-.photo img {width:110%;height:auto;position:absolute;left:-6%;bottom:-1%;filter:saturate(.76)}
-.orbit {position:absolute;inset:0;width:100%;fill:none;color:#54856a;stroke:currentColor;stroke-width:.8}
-.seal {position:absolute;width:30%;right:1%;bottom:2%;transform:rotate(-10deg)}
+.art {display:grid;place-items:center;perspective:1100px}
+.portrait {
+  width:min(92%,422px);
+  height:auto;
+  aspect-ratio:1;
+  border-radius:27% 5% 27% 5%;
+  box-shadow:0 16px 40px #112d231c;
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .portrait {
+    transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));
+    transition:transform .22s ease-out;
+  }
+}
 .section {border-top:1px solid var(--line);padding:68px 0}
 #projects {padding-top:46px}
 .heading {justify-content:space-between;margin-bottom:30px;gap:12px}
@@ -143,9 +150,7 @@ figcaption {margin-top:14px;text-align:center;font-size:10px}
   nav.open {display:grid}
   .hero {display:flex;flex-direction:column-reverse;text-align:center;gap:24px;padding:33px 0 39px}
   .art {width:100%}
-  .art:before {inset:0}
-  .portrait {width:min(54vw,240px)}
-  .seal {width:34%;right:-2%}
+  .portrait {width:min(68vw,280px)}
   .available,.location,.actions,.social {justify-content:center}
   .available {font-size:11px}
   .role {font-size:clamp(15px,4.1vw,20px);text-wrap:balance}

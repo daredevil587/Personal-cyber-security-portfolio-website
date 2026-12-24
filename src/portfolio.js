@@ -1,5 +1,22 @@
 import './chat.js';
 
+// Measure the fixed container so the portrait's own tilt never changes the pointer coordinates.
+const art = document.querySelector('.art');
+const motion = matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+function levelPortrait() {
+  art.style.removeProperty('--tilt-x');
+  art.style.removeProperty('--tilt-y');
+}
+art.addEventListener('pointermove', event => {
+  if (!motion.matches || event.pointerType !== 'mouse') return;
+  const rect = art.getBoundingClientRect();
+  art.style.setProperty('--tilt-x', (0.5 - (event.clientY - rect.top) / rect.height) * 6 + 'deg');
+  art.style.setProperty('--tilt-y', ((event.clientX - rect.left) / rect.width - 0.5) * 8 + 'deg');
+});
+art.addEventListener('pointerleave', levelPortrait);
+art.addEventListener('pointercancel', levelPortrait);
+motion.addEventListener('change', levelPortrait);
+
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('nav');
 function setMenu(open) {
