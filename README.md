@@ -6,6 +6,8 @@ Four case studies cover database recovery, Linux administration, Windows network
 
 The [phishing detector](./demo.html) highlights evidence and explains the score for a sample or a custom email. It processes the text locally in the browser.
 
+The [interactive risk matrix](./risks.html) explores a snapshot of the ten scenarios in [NexaCloud](https://github.com/daredevil587/nexacloud-grc-project/blob/main/risk_register_output.csv). The sliders run locally and leave the original scores unchanged. The tests compare each entry in `src/register.json` with the scoring bands in `src/rating.js`.
+
 ## How it is built
 
 Plain HTML, CSS and JavaScript, bundled with Vite. There is no framework, no tracking and no third-party script.

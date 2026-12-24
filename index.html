@@ -61,7 +61,10 @@
     </div>
   </section>
   <section class="wrap section" id="projects">
-    <div class="heading"><h2>Selected projects<span>.</span></h2><a class="textlink" href="https://github.com/daredevil587">View GitHub <svg><use href="#ne"/></svg></a></div>
+    <div class="heading"><h2>Selected projects<span>.</span></h2><div class="trials">
+      <a href="./demo.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Try PhishGuard</a>
+      <a href="./risks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/></svg>Explore risk matrix</a>
+    </div></div>
     <div class="cards">
       <article class="card mysql" id="mysql">
         <img src="./img/mysql.svg" alt="" width="220" height="220">
@@ -92,7 +95,7 @@
         <figure><ol><li>Menu</li><li>Select task</li><li>One or many users</li><li>Account change</li></ol><figcaption>Workflow · Illustration</figcaption></figure>
         <h3>Problem</h3><p>Creating accounts and resetting passwords by hand means repeating the same administration steps for every user.</p>
         <h3>My contribution</h3><p>I built a Bash menu for creating, updating and deleting accounts, resetting passwords and adding users in bulk.</p>
-        <h3>Test coverage</h3><p>The tool supports both single and bulk creation. Formal test results are pending. My next checks would cover duplicate usernames, missing fields and batches with a mix of valid and invalid entries.</p>
+        <h3>Planned tests</h3><p>I plan to check how the tool handles duplicate usernames, missing fields and batches that mix valid and invalid entries.</p>
         <h3>What I learned</h3><p>Bulk creation changes the impact of a mistake. It made me think about how to check each entry and show which accounts need attention.</p>
       </dialog>
       <article class="card windows" id="windows">
@@ -124,7 +127,7 @@
         <figure><ol><li>Lab traffic</li><li>Packets & services</li><li>IDS alerts</li><li>Log review</li></ol><figcaption>Workflow · Illustration</figcaption></figure>
         <h3>Problem</h3><p>A security alert needs context. What traffic triggered it, and which service was involved?</p>
         <h3>My contribution</h3><p>I inspected lab traffic in Wireshark and identified exposed services with Nmap. I used Snort IDS alerts and Splunk searches to investigate simulated events.</p>
-        <h3>Lab observations</h3><p>I identified exposed services and reviewed simulated alerts. The exercise focused on explaining individual events. It did not measure the detection rate.</p>
+        <h3>Lab observations</h3><p>I identified which services were exposed and reviewed the traffic behind simulated alerts. The goal was to explain each event from the available evidence.</p>
         <h3>What I learned</h3><p>An alert is a starting point. Comparing the time, addresses and ports with the packet capture helps explain what happened.</p>
       </dialog>
     </div>
@@ -148,7 +151,7 @@
           </div>
           <h3>NexaCloud GRC</h3>
           <p>I mapped 10 security risks to NIST SP 800-53 Rev. 5 controls and used Python to rank them by likelihood and impact, then export the register to Excel.</p>
-          <div class="refs"><a href="https://github.com/daredevil587/nexacloud-grc-project/blob/main/risk_register_output.csv">Risk register</a><a href="https://github.com/daredevil587/nexacloud-grc-project">Source code</a></div>
+          <div class="refs"><a href="./risks.html">Explore risk matrix</a><a href="https://github.com/daredevil587/nexacloud-grc-project">Source code</a></div>
         </article>
         <article id="generiq">
           <a href="./img/generiq-prices.webp" class="sample" aria-label="Enlarge GeneriQ price comparison screenshot"><img src="./img/generiq-prices.webp" width="1298" height="780" loading="lazy" alt="GeneriQ comparing prices for one supplement across UK pharmacies"></a>
@@ -195,7 +198,7 @@
     <article><h3>Project work</h3>Requirements analysis, risk registers, task planning, technical documentation and teamwork</article>
   </div></section>
   <section class="wrap section split" id="experience"><h2>Experience<span>.</span></h2><div class="rows">
-    <article><small>October 2026 – present</small><h3>Co-op Food · Customer Team Member</h3>I help customers, follow store procedures and escalate issues to the right colleague.</article>
+    <article id="coop"><small>October 2026 – present</small><h3>Co-op Food · Customer Team Member</h3>I help customers resolve queries, follow store procedures and flag issues that need a colleague’s support.</article>
     <article><small>April – October 2026</small><h3>Wingstop · Team Member</h3>I coordinated with teammates to keep orders moving during busy service periods.</article>
     <article><small>April 2025 – April 2026</small><h3>Sides · Team Member</h3>I served customers and adjusted priorities as orders and requests changed.</article>
     <article><h3>Professional development</h3><ul><li>Attended AWS Summit London 2026, exploring identity management and threat detection.</li><li>Completed Cyber Security 101 and Pre Security on TryHackMe, plus labs on Splunk searches and endpoint detection.</li><li>Completed Cisco Python Essentials 1 and 2, three Google cybersecurity courses and Forage simulations with Deloitte and AIG.</li><li>Working through the TryHackMe SOC Level 1 pathway.</li><li>Preparing for the ISC2 Certified in Cybersecurity exam.</li></ul></article>

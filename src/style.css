@@ -1,4 +1,5 @@
 @import "@fontsource-variable/anek-latin/wdth.css";
+@import "@fontsource-variable/fraunces";
 
 :root {
   --marigold: #f5b21a;
@@ -46,8 +47,8 @@ a:hover { text-decoration-color: var(--rose); }
 .skip { position: absolute; left: -99rem; background: var(--leaf); color: var(--paper); padding: 0.75rem 1rem; z-index: 2; }
 .skip:focus { left: 1rem; top: 1rem; }
 
-/* Opening: a marigold field with the email lying half on it */
-.hero { background: linear-gradient(var(--marigold) calc(100% - 13rem), var(--paper) 0); }
+/* PhishGuard demo */
+.hero { min-height:100vh; background:#fafaf5; padding-bottom:3rem; }
 
 .nav { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; align-items: baseline; justify-content: space-between; padding-block: 1.25rem; }
 .nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
@@ -56,7 +57,8 @@ a:hover { text-decoration-color: var(--rose); }
 .nav-name, .nav .nav-cv { font-weight: 650; }
 
 .intro { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem clamp(2rem, 5vw, 4rem); align-items: end; padding-block: clamp(1.75rem, 4vw, 3rem) clamp(1.75rem, 3vw, 2.5rem); }
-.intro h1 { max-width: 12ch; }
+.intro h1 { font:470 clamp(38px,6.2vw,80px)/1.1 "Fraunces Variable",Georgia,serif; letter-spacing:-.055em; }
+.intro h1 span {color:#488963}
 .intro p { max-width: 38rem; font-size: 1.25rem; line-height: 1.42; padding-bottom: 0.4rem; }
 
 /* The checker */
@@ -65,11 +67,11 @@ a:hover { text-decoration-color: var(--rose); }
   font: inherit; font-weight: 550; color: var(--leaf); background: transparent;
   border: 2px solid var(--leaf); border-radius: 99px; min-height: 2.75rem; padding: 0.2rem 1.1rem; cursor: pointer;
 }
-.picker button:hover { background: #ffd05f; }
+.picker button:hover { background: #e2efe5; }
 .picker [aria-pressed="true"], .picker [aria-pressed="true"]:hover { background: var(--leaf); color: var(--paper); }
 
-.desk { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); box-shadow: 0 1.5rem 3rem -1.5rem #10302a59; }
-.sheet { background: var(--paper); padding: clamp(1.5rem, 3.5vw, 2.75rem); min-height: 24rem; border: 2px solid var(--leaf); border-right: 0; }
+.desk { border-radius:20px; overflow:hidden; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); box-shadow: 0 1.5rem 3rem -1.5rem #10302a59; }
+.sheet { background: var(--paper); padding: clamp(1.5rem, 3.5vw, 2.75rem); min-height: 24rem; border: 1px solid #d6ded5; border-radius:20px 0 0 20px; border-right:0; }
 .field { display: flex; gap: 1rem; padding-bottom: 0.6rem; margin-bottom: 0.6rem; border-bottom: 1px solid #10302a33; }
 .field span { flex: 0 0 4.25rem; color: var(--leaf-soft); }
 .field b { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
@@ -171,9 +173,9 @@ code { font: 500 0.92em ui-monospace, "Cascadia Code", Menlo, Consolas, monospac
   .intro, .desk, .project, .columns, .rows > li, .labs .rows > li { grid-template-columns: minmax(0, 1fr); }
   .rows > li > .links { grid-column: 1; }
   .flip .project-text { order: 0; }
-  .sheet { min-height: 0; border-right: 2px solid var(--leaf); border-bottom: 0; }
+  .sheet { min-height: 0; border-radius:20px 20px 0 0; border-right:1px solid #d6ded5; border-bottom:0; }
   .message { font-size: 1.25rem; }
-  .hero { background: linear-gradient(var(--marigold) calc(100% - 20rem), var(--paper) 0); }
+
 }
 
 /* One moving moment: the highlighter runs across the evidence, in reading order. */

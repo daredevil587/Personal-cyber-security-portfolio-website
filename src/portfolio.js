@@ -23,6 +23,14 @@ if (legacy && (routes[legacy] || location.hash.startsWith('#/'))) {
 
 for (const button of document.querySelectorAll('.card button')) {
   const dialog = document.getElementById(button.getAttribute('aria-controls'));
+  // A project link from the profile should open the case study directly.
+  if (location.hash === '#' + button.closest('article').id) {
+    dialog.showModal();
+    dialog.addEventListener('close', () => {
+      history.replaceState(null, '', '#projects');
+      button.focus({ preventScroll: true });
+    }, { once: true });
+  }
   button.addEventListener('click', () => {
     dialog.showModal();
     dialog.scrollTop = 0;

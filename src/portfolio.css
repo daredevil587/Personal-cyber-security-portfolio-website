@@ -234,3 +234,19 @@ figcaption {margin-top:14px;text-align:center;font-size:10px}
   #maze {flex-direction:column;align-items:flex-start;gap:15px}
   .trophy {width:65px}
 }
+
+.trials {display:flex;gap:10px;flex-wrap:wrap}
+.trials a {display:flex;gap:9px;align-items:center;border:1px solid #a4bcb0;padding:11px 17px;border-radius:99px;font-size:14px;font-weight:600}
+.trials a:hover {background:#e2efe5;border-color:var(--green)}
+.trials svg {width:18px;height:18px}
+#coop small {display:flex;align-items:center;gap:9px}
+#coop small:before {content:"";width:8px;height:8px;border-radius:50%;background:#388455}
+@media(max-width:900px) {
+  .heading {flex-direction:column;align-items:start;gap:18px}
+  .trials a {padding:10px 13px;font-size:13px;gap:7px}
+}
+@media(max-width:400px) {
+  .trials {gap:6px}
+  .trials a {padding:10px 9px;font-size:12px}
+  .trials svg {width:15px;height:15px}
+}

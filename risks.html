@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NexaCloud risk register · Uttam Yadav</title>
+  <meta name="description" content="Explore ten scenarios in Uttam Yadav’s NexaCloud risk register and see how likelihood and impact affect priority.">
+  <link rel="icon" href="./img/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/portfolio.css">
+  <link rel="stylesheet" href="/src/risks.css">
+  <script type="module" src="/src/risks.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="./" aria-label="Uttam Yadav home">UY<span>.</span></a>
+  <a class="textlink" href="./#projects">← Back to projects</a>
+</div></header>
+<main class="wrap">
+  <small>Security risk assessment · Practice project</small>
+  <h1>NexaCloud risk register<span>.</span></h1>
+  <p class="lead">I mapped ten risks to NIST SP 800-53 Rev. 5 controls. Choose a scenario, then adjust the scores to see what would change its priority.</p>
+  <noscript>Enable JavaScript to use the matrix or open the original register below.</noscript>
+  <div id="explorer" hidden>
+    <section class="scenario">
+      <label for="entry">Scenario</label>
+      <select id="entry"></select>
+      <div class="facts">
+        <div><small>Owner</small><b id="owner"></b></div>
+        <div><small>Controls</small><b id="controls"></b></div>
+      </div>
+      <small>Response in the register</small>
+      <p id="response"></p>
+      <div class="sliders">
+        <label for="likelihood">Likelihood <output for="likelihood" id="likelihood-value"></output></label>
+        <input id="likelihood" type="range" min="1" max="5" step="1">
+        <label for="impact">Impact <output for="impact" id="impact-value"></output></label>
+        <input id="impact" type="range" min="1" max="5" step="1">
+      </div>
+      <div class="original"><span id="baseline"></span><button type="button" id="reset">Reset scores</button></div>
+    </section>
+    <section class="visual" aria-label="Score matrix">
+      <div role="status" aria-atomic="true">
+        <small id="mode"></small>
+        <h2 id="result"></h2>
+      </div>
+      <div class="chart" aria-hidden="true">
+        <span>Impact ↑</span>
+        <div id="grid"></div>
+        <span>Likelihood →</span>
+      </div>
+      <ul class="key"><li class="low">Low 1–5</li><li class="medium">Medium 6–9</li><li class="high">High 10–19</li><li class="critical">Critical 20–25</li></ul>
+    </section>
+  </div>
+  <p class="note">Scores use the thresholds in my Python project. Changes here are hypothetical and stay in your browser.</p>
+  <div class="refs">
+    <a href="https://github.com/daredevil587/nexacloud-grc-project/blob/main/risk_register_output.csv">Original register</a>
+    <a href="https://github.com/daredevil587/nexacloud-grc-project/blob/main/risk_scorer.py">Python scoring logic</a>
+  </div>
+</main>
+</body></html>
