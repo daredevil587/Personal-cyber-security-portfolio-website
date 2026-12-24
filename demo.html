@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phishing detector · Uttam Yadav</title>
+    <meta name="description" content="Try a phishing detector in your browser, and see the security and software projects Uttam Yadav has built. Final-year BSc Cyber Security and Networks, University of East London." />
+    <link rel="canonical" href="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/demo.html" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f5b21a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Uttam Yadav: security tools that show their working" />
+    <meta property="og:description" content="Try a phishing detector in your browser, and see how the projects behind it were built." />
+    <meta property="og:url" content="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/demo.html" />
+    <meta property="og:image" content="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/img/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="./#projects">Back to projects</a>
+
+    <header class="hero">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="nav-name" href="./">Uttam Yadav</a>
+        <ul>
+          <li><a href="./#projects">Projects</a></li>
+          <li><a href="./#skills">Lab work</a></li>
+          <li><a href="./#experience">Experience</a></li>
+          <li><a href="./#contact">Contact</a></li>
+          <li><a class="nav-cv" href="./Uttam-Yadav-CV.pdf">CV (PDF)</a></li>
+        </ul>
+      </nav>
+
+      <div class="wrap intro" id="top">
+        <h1>Security tools that show their working</h1>
+        <p>I’m Uttam Yadav, a final-year cyber security student at the University of East London. I build software, test it, and write down where it falls short. Start with this one: it reads an email and tells you why it might be a scam.</p>
+      </div>
+
+      <section class="checker wrap" aria-label="Phishing checker demo">
+        <div class="picker" role="group" aria-label="Choose an email to check"></div>
+
+        <div class="desk">
+          <div class="sheet">
+            <div class="reading">
+              <p class="field"><span>From</span> <b data-show="sender"><mark class="sender">PayPal &lt;security@paypa1.com&gt;</mark></b></p>
+              <p class="field"><span>Subject</span> <b data-show="subject"><mark class="words">Urgent</mark>: <mark class="words">verify your account</mark></b></p>
+              <p class="message" data-show="body">Your <mark class="words">account has been limited</mark>. <mark class="words">Verify your account</mark> <mark class="words">immediately</mark> at <mark class="link">http://paypal.com.secure-login.example/verify</mark> or it <mark class="words">will be closed</mark>.</p>
+              <p class="note">Look at the sender again. The last letter of “paypal” is the number 1.</p>
+            </div>
+            <form class="writing" hidden>
+              <label>From <input name="sender" autocomplete="off" placeholder="Name &lt;name@company.com&gt;" /></label>
+              <label>Subject <input name="subject" autocomplete="off" /></label>
+              <label>Message, including any links <textarea name="body" rows="5"></textarea></label>
+            </form>
+          </div>
+
+          <div class="result" data-level="high">
+            <p class="verdict" role="status"><strong class="score">100</strong><span class="verdict-text"><b>Likely phishing</b> Score out of 100</span></p>
+            <ul class="reasons">
+              <li class="sender">Sender pretends to be PayPal: paypa1.com</li>
+              <li class="words">Urgent language: “urgent”, “immediately”</li>
+              <li class="words">Threat about an account: “account has been limited”, “will be closed”</li>
+              <li class="words">Asks for login or personal details: “verify your account”</li>
+              <li class="link">Link to paypal.com.secure-login.example is not encrypted</li>
+              <li class="link">Link pretends to be PayPal: paypal.com.secure-login.example</li>
+              <li class="model">The trained model rates the wording over 99% likely to be phishing</li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">This runs inside your browser. Nothing you type is sent anywhere.</p>
+      </section></header></body></html>

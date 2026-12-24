@@ -2,7 +2,9 @@
 
 **[Open the site](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/)**
 
-The page opens with a working phishing detector. Pick an example or write your own email, and it highlights the evidence and explains the score. Everything runs in the browser, so nothing you type is sent anywhere.
+Four case studies cover database recovery, Linux administration, Windows networking and monitoring. The diagrams illustrate workflows. The MySQL dissertation is in progress.
+
+The [phishing detector](./demo.html) highlights evidence and explains the score for a sample or a custom email. It processes the text locally in the browser.
 
 ## How it is built
 
@@ -10,7 +12,9 @@ Plain HTML, CSS and JavaScript, bundled with Vite. There is no framework, no tra
 
 | File | Job |
 |---|---|
-| `index.html` | All the page content, readable without JavaScript |
+| `index.html` | Portfolio, project details and contact information |
+| `src/portfolio.js` and `src/portfolio.css` | Case study dialogs, mobile menu and responsive layout |
+| `demo.html` | Standalone phishing checker |
 | `src/checker/engine.js` | The detector's rules and model, rewritten from Python |
 | `src/checker/examples.js` | The example emails |
 | `src/main.js` | Connects the detector to the page |
@@ -23,10 +27,10 @@ Plain HTML, CSS and JavaScript, bundled with Vite. There is no framework, no tra
 
 ## Run it
 
-You need Node.js 22.
+Use Node.js 22.12+ or 24 and npm.
 
 ```bash
-npm install
+npm ci
 npm run dev       # work on the site
 npm test          # check the detector
 npm run deploy    # test, build and publish to GitHub Pages
