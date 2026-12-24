@@ -1,0 +1,43 @@
+#ask:not([hidden]) {
+  display:flex;align-items:center;gap:9px;position:fixed;bottom:22px;right:22px;z-index:4;
+  padding:14px 19px;border-radius:99px;background:var(--green);color:white;
+  box-shadow:0 4px 24px #0e342630;border:1px solid #ffffff80;font-size:15px;font-weight:600;
+}
+#ask:hover {background:#24614f}
+#ask svg {color:#d7eda8;width:22px;height:22px}
+#guide[open] {
+  position:fixed;inset:auto 20px 20px auto;margin:0;display:flex;flex-direction:column;
+  width:min(402px,calc(100vw - 40px));height:min(584px,calc(100dvh - 40px));max-height:none;
+  max-width:none;padding:0;overflow:hidden;box-shadow:0 18px 65px #08201d38;
+  background:var(--paper);border:1px solid #d6ded5;
+}
+#guide::backdrop {background:#102f293d}
+#guide button {width:auto;height:auto;background:transparent;border-radius:0;color:inherit;font:inherit}
+#guide .chat-head {display:flex;align-items:center;gap:13px;padding:19px;background:var(--green);color:white}
+.chat-head>span {background:#d7eda8;color:var(--green);padding:10px 7px;border-radius:50%;font:600 21px/1 var(--serif);letter-spacing:-.09em}
+#chat-title {font:600 18px/1.3 "DM Sans Variable",sans-serif;letter-spacing:-.025em;padding:0}
+#guide .chat-head p {font-size:13px;color:#d4e6dd}
+#guide #close-guide {margin-left:auto;font-size:25px;width:36px;height:36px;border-radius:50%;background:#ffffff15;line-height:1}
+.thread {overflow-y:auto;overscroll-behavior:contain;flex:1;padding:20px;font-size:15px;line-height:1.48}
+#guide .bubble {margin:0 0 12px;padding:13px 15px;background:#ebf0e8;border-radius:16px 16px 16px 3px;color:var(--ink);max-width:96%;width:fit-content;overflow-wrap:anywhere;scroll-margin:12px}
+#guide .visitor {margin-left:auto;background:var(--green);color:white;border-radius:16px 16px 3px 16px}
+.bubble div,#suggestions {display:flex;gap:9px;flex-wrap:wrap}
+.bubble div {margin-top:11px}
+.bubble a,#clear-chat {text-decoration:underline;text-underline-offset:3px}
+.bubble a {font-size:14px;font-weight:650}
+#guide #suggestions button {font-size:14px;padding:8px 12px;border-radius:16px;border:1px solid #adc0b4;color:var(--green);font-weight:550}
+#guide #suggestions button:hover {background:#e6efdf}
+#guide #ask-form {position:static;display:flex;gap:8px;background:white;border:1px solid #8fa79a;border-radius:24px;padding:4px;margin:0 15px;height:auto;pointer-events:auto}
+#ask-form:focus-within {outline:2px solid var(--green)}
+#question {min-width:0;flex:1;border:0;outline:0;margin-left:10px;font:inherit;background:transparent;color:inherit}
+#guide #ask-form button {display:grid;place-items:center;background:var(--green);color:white;border-radius:50%;width:40px;height:40px}
+.chat-meta {font-size:12px;display:flex;justify-content:space-between;gap:6px;margin:11px 21px 15px;color:var(--muted)}
+.foot {padding-bottom:58px}
+@media(max-width:760px) {
+  #ask:not([hidden]) {right:12px;bottom:max(12px,env(safe-area-inset-bottom));padding:14px}
+  #ask span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #guide[open] {inset:auto 8px 8px;width:calc(100vw - 16px);height:min(600px,calc(100dvh - 16px))}
+  #guide .chat-head {padding:12px}
+  .thread {padding:14px}
+  .chat-meta {margin:10px 15px max(13px,env(safe-area-inset-bottom))}
+}

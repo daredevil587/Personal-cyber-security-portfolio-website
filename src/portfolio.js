@@ -1,3 +1,5 @@
+import './chat.js';
+
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('nav');
 function setMenu(open) {

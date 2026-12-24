@@ -37,3 +37,7 @@ npm run dev       # work on the site
 npm test          # check the detector
 npm run deploy    # test, build and publish to GitHub Pages
 ```
+
+## Portfolio guide
+
+The homepage opens the local Q&A panel at `#ask`. Edit the curated facts and matching rules in `src/answers.js` and run `npm test` to check them. The guide uses no API, browser storage or chat analytics. Messages remain in the open page until cleared or refreshed. Only include public information in this file and in the downloadable CV.

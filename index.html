@@ -69,17 +69,17 @@
       <article class="card mysql" id="mysql">
         <img src="./img/mysql.svg" alt="" width="220" height="220">
         <small><i></i>Dissertation · In progress</small>
-        <h3>MySQL Security and Recovery System</h3><p>Detecting suspicious queries and designing a way to recover data with approval.</p>
-        <button aria-haspopup="dialog" aria-controls="mysql-detail" aria-label="View case study for MySQL Security and Recovery System">View case study <svg><use href="#ne"/></svg></button>
+        <h3>MySQL Security and Data Recovery System</h3><p>Detecting suspicious queries and designing a way to recover data with approval.</p>
+        <button aria-haspopup="dialog" aria-controls="mysql-detail" aria-label="View case study for MySQL Security and Data Recovery System">View case study <svg><use href="#ne"/></svg></button>
       </article>
       <dialog id="mysql-detail" aria-labelledby="mysql-title" class="mysql">
         <form method="dialog"><button aria-label="Close project">×</button></form>
         <small>Dissertation · In progress</small>
-        <h2 id="mysql-title">MySQL Security and Recovery System</h2><p class="tools">Python · MySQL · Random Forest</p>
+        <h2 id="mysql-title">MySQL Security and Data Recovery System</h2><p class="tools">Python · MySQL · Random Forest</p>
         <figure><ol><li>SQL query</li><li>Proxy checks</li><li>Archive</li><li>Approved restore</li></ol><figcaption>Proposed design · Illustration</figcaption></figure>
         <h3>Problem</h3><p>How can a database team respond to a suspicious change without losing the original data or the record of who restored it?</p>
         <h3>My contribution</h3><p>I’m designing a Python proxy for SQL queries. The plan combines fixed rules with a Random Forest classifier. The proposed recovery process archives records within a transaction, requires approval for restoration and logs each action.</p>
-        <h3>Planned evaluation</h3><p>I plan to measure detection accuracy on labelled queries, compare restored records with their original values and measure the extra latency introduced by the proxy. Results are pending.</p>
+        <h3>Planned evaluation</h3><p>I plan to measure precision, recall, false positives and request latency. I’ll also check that restored records match their original values and failed transactions roll back correctly.</p>
         <h3>Design lesson</h3><p>Detection and recovery need separate tests. Flagging the right query tells me little about whether I can restore the affected records correctly.</p>
       </dialog>
       <article class="card linux" id="linux">
@@ -111,7 +111,7 @@
         <figure><ol><li>VMware client</li><li>DHCP lease</li><li>DNS lookup</li><li>Resolved address</li></ol><figcaption>Workflow · Illustration</figcaption></figure>
         <h3>Problem</h3><p>Clients on a lab network needed an IP address and a way to reach hosts by name.</p>
         <h3>My contribution</h3><p>I configured DHCP and DNS on Windows Server 2019 in VMware. I documented the settings and checked the results from a client.</p>
-        <h3>Verified results</h3><p>The client received an IP address through DHCP and resolved a host name through DNS. I documented both checks as part of the lab.</p>
+        <h3>Verified results</h3><p>A Windows 10 client received an IP address through DHCP. I used nslookup to verify name resolution and documented both checks.</p>
         <h3>What I learned</h3><p>A valid IP address confirms one part of the setup. Testing name resolution separately helps isolate a DNS problem from an addressing problem.</p>
       </dialog>
       <article class="card monitoring" id="monitoring">
@@ -140,8 +140,8 @@
             <div class="meter"></div>
             <div><b>15 / 6,930</b> false alarms on legitimate emails</div>
           </div>
-          <h3>PhishGuard</h3>
-          <p>I combined email rules with a trained model to explain why a message looks suspicious. The evaluation used 7,847 emails held out of training.</p>
+          <h3>PhishGuard · AI SOC phishing detector</h3>
+          <p>I built an email triage tool with Python, Streamlit, TF-IDF and logistic regression. It achieved 98.5% recall and a 0.22% false positive rate on 7,847 archived test emails. Results may differ on newer attacks.</p>
           <div class="refs"><a href="./demo.html">Try the detector</a><a href="https://github.com/daredevil587/ai-soc-phishing-detector#results">Code &amp; results</a></div>
         </article>
         <article id="nexacloud">
@@ -150,7 +150,7 @@
             <div><span>3<small>Likelihood</small></span> × <span>5<small>Impact</small></span> = <span>15<small>High risk</small></span></div>
           </div>
           <h3>NexaCloud GRC</h3>
-          <p>I mapped 10 security risks to NIST SP 800-53 Rev. 5 controls and used Python to rank them by likelihood and impact, then export the register to Excel.</p>
+          <p>I mapped 10 simulated risks to NIST SP 800-53 Rev. 5 controls. My Python scripts rank risks, export CSV and create an Excel register with owners, status and proposed mitigations.</p>
           <div class="refs"><a href="./risks.html">Explore risk matrix</a><a href="https://github.com/daredevil587/nexacloud-grc-project">Source code</a></div>
         </article>
         <article id="generiq">
@@ -186,27 +186,51 @@
     <h2>About me<span>.</span></h2>
     <div><p>I’m a final-year BSc (Hons) Cybersecurity &amp; Networks student at the University of East London. I like finding out how systems work, investigating security problems and building practical tools.</p>
     <p>My work ranges from configuring Windows Server to automating Linux tasks and monitoring networks. For my dissertation, I’m exploring how to detect suspicious SQL queries and restore affected data with a clear record of who authorised the change.</p>
-    <p>I’m looking for a role in cloud security where I can learn from experienced engineers and help keep important services secure and reliable.</p>
-    <article class="education"><small>Education</small><h3>University of East London</h3><p>BSc (Hons) Cybersecurity &amp; Networks<br>January 2025 – expected July 2027</p>
-    <dl><dt>Year 2 average · First-class standard</dt><dd>83.13%</dd><dt>Database Systems</dt><dd>90%</dd><dt>Systems Administration</dt><dd>83%</dd><dt>Data Communications &amp; Networks</dt><dd>80%</dd></dl></article></div>
+    <p>I’m looking for graduate roles in cyber security, cloud security and technology operations. I speak English, Nepali, Hindi and Bhojpuri.</p>
+    <article class="education" id="education"><small>Education</small><h3>University of East London</h3><p>BSc (Hons) Cybersecurity &amp; Networks<br>January 2025 – expected July 2027</p>
+    <p>Current study includes Enterprise Architecture &amp; Cloud, Business Continuity and Project Management.</p><dl><dt>Year 2 average · First-class standard</dt><dd>83.13%</dd><dt>Year 1 average</dt><dd>77%</dd><dt>Database Systems</dt><dd>90%</dd><dt>Systems Administration</dt><dd>83%</dd><dt>Data Communications &amp; Networks</dt><dd>80%</dd></dl></article></div>
   </section>
   <section class="wrap section split" id="skills"><h2>Skills<span>.</span></h2><div class="rows">
     <article><h3>Programming &amp; databases</h3>Python, Bash, PowerShell, SQL, MySQL</article>
     <article><h3>Systems</h3>Ubuntu/Linux, Windows, Windows Server 2019, VMware, Docker</article>
     <article><h3>Networking</h3>TCP/IP, DNS, DHCP, subnetting, Wireshark, Nmap</article>
-    <article><h3>Security</h3>Splunk SPL, Snort IDS, access controls, security monitoring</article>
+    <article><h3>Security</h3>Splunk SPL, Snort IDS, phishing analysis, access controls, security monitoring and NIST SP 800-53 control mapping</article>
     <article><h3>Project work</h3>Requirements analysis, risk registers, task planning, technical documentation and teamwork</article>
   </div></section>
   <section class="wrap section split" id="experience"><h2>Experience<span>.</span></h2><div class="rows">
-    <article id="coop"><small>October 2026 – present</small><h3>Co-op Food · Customer Team Member</h3>I help customers resolve queries, follow store procedures and flag issues that need a colleague’s support.</article>
-    <article><small>April – October 2026</small><h3>Wingstop · Team Member</h3>I coordinated with teammates to keep orders moving during busy service periods.</article>
-    <article><small>April 2025 – April 2026</small><h3>Sides · Team Member</h3>I served customers and adjusted priorities as orders and requests changed.</article>
-    <article><h3>Professional development</h3><ul><li>Attended AWS Summit London 2026, exploring identity management and threat detection.</li><li>Completed Cyber Security 101 and Pre Security on TryHackMe, plus labs on Splunk searches and endpoint detection.</li><li>Completed Cisco Python Essentials 1 and 2, three Google cybersecurity courses and Forage simulations with Deloitte and AIG.</li><li>Working through the TryHackMe SOC Level 1 pathway.</li><li>Preparing for the ISC2 Certified in Cybersecurity exam.</li></ul></article>
+    <article id="nepal"><small>University project · In progress</small><h3>Generic Medicine Nepal · Project Manager</h3>I lead planning for a three-person team developing a medicine comparison platform. I’m breaking down the work, mapping task dependencies and preparing a resource plan, risk register and communication plan.</article>
+    <article id="coop"><small>October 2026 – present</small><h3>Co-op Food · Customer Team Member</h3>At the Wanstead store in London, I resolve customer queries, coordinate tasks during busy shifts and follow store procedures to escalate issues when needed.</article>
+    <article><small>April – October 2026</small><h3>Wingstop · Team Member</h3>At the Stratford branch in London, I coordinated tasks with teammates as demand changed during peak service. I earned Employee of the Month recognition.</article>
+    <article><small>April 2025 – April 2026</small><h3>Sides · Team Member</h3>I shared customer service tasks with teammates in London and adjusted priorities to keep orders moving.</article>
+    <article id="development"><h3>Professional development</h3><ul><li>Attended AWS Summit London 2026, exploring identity management and threat detection.</li><li>Completed Cyber Security 101 and Pre Security on TryHackMe, plus labs on Splunk searches and endpoint detection.</li><li>Completed Cisco Python Essentials 1 and 2, three Google cybersecurity courses, the Deloitte Cyber and Data Analytics simulations and the AIG cybersecurity simulation on Forage.</li><li>Working through the TryHackMe SOC Level 1 pathway.</li><li>Preparing for the ISC2 Certified in Cybersecurity exam.</li></ul></article>
   </div></section>
 </main>
 <footer id="contact"><div class="wrap">
-  <h2>Get in touch<span>.</span></h2><p>I’m open to cloud security opportunities. Let’s talk.</p>
+  <h2>Get in touch<span>.</span></h2><p>I’m open to graduate roles in cyber security, cloud security and technology operations.</p>
   <a class="mail" href="mailto:uy913323@gmail.com">uy913323@gmail.com <svg><use href="#ne"/></svg></a>
   <div class="foot"><a href="https://github.com/daredevil587">GitHub</a><a href="https://www.linkedin.com/in/uttam-yadav-a38200237">LinkedIn</a><a href="./Uttam-Yadav-CV.pdf" download>Download CV</a><a href="#top">Back to top ↑</a></div>
 </div></footer>
+<button id="ask" type="button" aria-haspopup="dialog" aria-controls="guide" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></svg>
+  <span>Ask about Uttam</span>
+</button>
+<dialog id="guide" aria-labelledby="chat-title">
+  <div class="chat-head">
+    <span aria-hidden="true">UY.</span>
+    <div><h2 id="chat-title">Ask about Uttam</h2><p>Automated portfolio guide</p></div>
+    <button id="close-guide" type="button" aria-label="Close chat">×</button>
+  </div>
+  <div class="thread" tabindex="0" aria-label="Conversation">
+    <p class="bubble">Hi! I can answer questions about Uttam’s projects, experience and studies. What would you like to know?</p>
+    <div id="conversation" role="log" aria-label="Questions and answers" aria-live="polite"></div>
+    <div id="suggestions" aria-label="Suggested questions"></div>
+  </div>
+  <form id="ask-form" autocomplete="off">
+    <input id="question" type="text" maxlength="280" placeholder="Ask about Uttam…" aria-label="Your question" required>
+    <button type="submit" aria-label="Send question">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+    </button>
+  </form>
+  <div class="chat-meta">Answers stay in this browser.<button type="button" id="clear-chat">Clear chat</button></div>
+</dialog>
 </body></html>
