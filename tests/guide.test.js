@@ -41,3 +41,26 @@ test('follow-ups distinguish measured phishing results from planned dissertation
   assert.match(answer('How will he test it?', 'mysql').text, /planned/);
   assert.equal(answer('How accurate is it?').topic,'fallback');
 });
+test('public project names and recruiter questions select the right answer', () => {
+  for (const [question, topic] of [
+    ['Web documents tools project', 'documents'], ['web-document-tools', 'documents'],
+    ['What is DocPrivacy?', 'documents'], ['Tell me about Hey Marta', 'marta'],
+    ['Maze Escape GitHub', 'maze'], ['What has he shipped?', 'projects'],
+    ['What makes him a good hire?', 'fit'], ['Other projects', 'more'],
+    ['What university projects did he do?', 'university'], ['SQL Server', 'payment'],
+    ['What did he build with Packet Tracer?', 'design'], ['Vulnerability assessment', 'assessment'],
+    ['What is his favourite programming language?', 'fallback'], ['Does he know Azure?', 'azure']
+  ]) assert.equal(answer(question).topic, topic, question);
+});
+test('questions about a project keep its context and link to the correct repo', () => {
+  assert.equal(answer('Does it upload files?', 'documents').topic, 'privacy');
+  assert.equal(answer('How do voice commands work?', 'marta').topic, 'voice');
+  for (const [topic,repo] of [
+    ['privacy','web-document-tools'], ['voice','hey-marta'], ['maze','Maze-Escape'],
+    ['phishing','ai-soc-phishing-detector'], ['risk','nexacloud-grc-project'], ['generiq','generiq']
+  ]) {
+    const reply=answer('Show me its source code',topic);
+    assert.ok(reply.links.some(([,url])=>url.endsWith('/'+repo)),topic);
+    assert.equal(answer('What is his salary?',topic).topic,'fallback');
+  }
+});

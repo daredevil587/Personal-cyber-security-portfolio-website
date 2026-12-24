@@ -65,6 +65,68 @@
       <a href="./demo.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Try PhishGuard</a>
       <a href="./risks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/></svg>Explore risk matrix</a>
     </div></div>
+    <section id="builds" aria-label="Public projects">
+      <div class="builds">
+        <article id="phishguard">
+          <div class="sample mailcheck">
+            <div><b>903 / 917</b> phishing emails flagged</div>
+            <div class="meter"></div>
+            <div><b>15 / 6,930</b> false alarms on legitimate emails</div>
+          </div>
+          <h3>PhishGuard · AI SOC phishing detector</h3>
+          <p>I built an email triage tool with Python, Streamlit, TF-IDF and logistic regression. It achieved 98.5% recall and a 0.22% false positive rate on 7,847 archived test emails. Results may differ on newer attacks.</p>
+          <div class="refs"><a href="./demo.html">Try the detector</a><a href="https://github.com/daredevil587/ai-soc-phishing-detector#results">Code &amp; results</a></div>
+        </article>
+        <article id="nexacloud">
+          <div class="sample risk">
+            <b>Misconfigured S3 bucket</b>
+            <div><span>3<small>Likelihood</small></span> × <span>5<small>Impact</small></span> = <span>15<small>High risk</small></span></div>
+          </div>
+          <h3>NexaCloud GRC</h3>
+          <p>I mapped 10 simulated risks to NIST SP 800-53 Rev. 5 controls. My Python scripts rank risks, export CSV and create an Excel register with owners, status and proposed mitigations.</p>
+          <div class="refs"><a href="./risks.html">Explore risk matrix</a><a href="https://github.com/daredevil587/nexacloud-grc-project">Source code</a></div>
+        </article>
+        <article id="documents">
+          <a class="sample" href="./img/docprivacy-redact.webp" aria-label="Enlarge the DocPrivacy redaction screenshot"><img src="./img/docprivacy-redact.webp" width="1300" height="758" loading="lazy" alt="DocPrivacy Tools PDF redaction screen"></a>
+          <h3>DocPrivacy Tools</h3>
+          <p>I built 16 PDF and image tools with Astro and React. Visitors can redact PDFs, remove metadata and extract text with OCR while processing files in the browser.</p>
+          <div class="refs"><a href="https://daredevil587.github.io/web-document-tools/">Open Web Document Tools</a><a href="https://github.com/daredevil587/web-document-tools">Source code</a></div>
+        </article>
+        <article id="generiq">
+          <a href="./img/generiq-prices.webp" class="sample" aria-label="Enlarge GeneriQ price comparison screenshot"><img src="./img/generiq-prices.webp" width="1298" height="780" loading="lazy" alt="GeneriQ comparing prices for one supplement across UK pharmacies"></a>
+          <h3>GeneriQ</h3>
+          <p>I built a medicine price comparison site with Next.js and PostgreSQL. Users can search by active ingredient and compare offers from UK pharmacies.</p>
+          <div class="refs"><a href="./img/generiq-prices.webp">Screenshot</a><a href="https://github.com/daredevil587/generiq">Source code</a></div>
+        </article>
+        <article id="hey-marta">
+          <div class="sample player-art" aria-hidden="true">
+            <svg viewBox="0 0 320 150" fill="none" stroke="currentColor" stroke-linecap="round">
+              <circle cx="160" cy="75" r="57" stroke-dasharray="1 6"/>
+              <circle cx="160" cy="75" r="43" stroke-width="2"/>
+              <path d="M151 58L176 75L151 92Z" fill="currentColor"/>
+              <g stroke-width="5"><path id="bars" d="M15 71v8m10-19v30m10-42v54m10-38v22m10-53v84m10-66v48m10-31v14m10-25v36m10-22v8"/><use href="#bars" transform="translate(320 0) scale(-1 1)"/></g>
+            </svg>
+          </div>
+          <h3>Hey Marta</h3>
+          <p>I built a music player for local audio files. It stores playback history in the browser and supports hands-free commands where speech recognition is available.</p>
+          <div class="refs"><a href="https://daredevil587.github.io/hey-marta/">Open player</a><a href="https://github.com/daredevil587/hey-marta">Source code</a></div>
+        </article>
+        <article id="maze-escape">
+          <div class="sample maze-art" aria-hidden="true">
+            <svg viewBox="0 0 320 150" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M45 52V19H275V98M275 119V131H45V74M63 19V51H88V36H108M130 19V50H152V35H178V56H197V36H251V54H220V73H254M70 78H93V97H70V113H115V73H143V94H165V75H183V111H204V92H231V111M115 131H136V113H165M253 131V92"/>
+              <path d="M25 63H118V58H119V59H160V65H207V82H242V120H265V108H294" stroke-dasharray="3 6" stroke="#326850"/>
+              <circle cx="25" cy="63" r="5" fill="#fff"/><circle cx="294" cy="108" r="6" fill="#b8db79"/>
+            </svg>
+          </div>
+          <h3>Maze Escape</h3>
+          <p>I co-created a five-level JavaScript game that adapts to player performance. Our pitch won first place in the UEL AI Build-a-Thon idea-pitching track.</p>
+          <div class="refs"><a href="https://daredevil587.github.io/Maze-Escape/">Play the game</a><a href="https://github.com/daredevil587/Maze-Escape">Source code</a></div>
+        </article>
+      </div>
+      <a class="textlink source" href="https://github.com/daredevil587/Personal-cyber-security-portfolio-website">Explore this portfolio’s source code <svg><use href="#ne"/></svg></a>
+    </section>
+    <h3 id="studies">University case studies</h3>
     <div class="cards">
       <article class="card mysql" id="mysql">
         <img src="./img/mysql.svg" alt="" width="220" height="220">
@@ -110,7 +172,7 @@
         <h2 id="windows-title">Windows Server Network Services Lab</h2><p class="tools">Windows Server 2019 · VMware · DHCP · DNS</p>
         <figure><ol><li>VMware client</li><li>DHCP lease</li><li>DNS lookup</li><li>Resolved address</li></ol><figcaption>Workflow · Illustration</figcaption></figure>
         <h3>Problem</h3><p>Clients on a lab network needed an IP address and a way to reach hosts by name.</p>
-        <h3>My contribution</h3><p>I configured DHCP and DNS on Windows Server 2019 in VMware. I documented the settings and checked the results from a client.</p>
+        <h3>My contribution</h3><p>I configured Active Directory, DHCP, DNS and user permissions on Windows Server 2019 in VMware. I documented the settings and investigated why clients could not join the domain.</p>
         <h3>Verified results</h3><p>A Windows 10 client received an IP address through DHCP. I used nslookup to verify name resolution and documented both checks.</p>
         <h3>What I learned</h3><p>A valid IP address confirms one part of the setup. Testing name resolution separately helps isolate a DNS problem from an addressing problem.</p>
       </dialog>
@@ -126,41 +188,19 @@
         <h2 id="monitoring-title">Network Monitoring and Security Analysis</h2><p class="tools">Wireshark · Nmap · Splunk SPL · Snort IDS</p>
         <figure><ol><li>Lab traffic</li><li>Packets & services</li><li>IDS alerts</li><li>Log review</li></ol><figcaption>Workflow · Illustration</figcaption></figure>
         <h3>Problem</h3><p>A security alert needs context. What traffic triggered it, and which service was involved?</p>
-        <h3>My contribution</h3><p>I inspected lab traffic in Wireshark and identified exposed services with Nmap. I used Snort IDS alerts and Splunk searches to investigate simulated events.</p>
+        <h3>My contribution</h3><p>I inspected lab traffic in Wireshark and TShark and identified exposed services with Nmap. I wrote Snort rules for SSH and ICMP traffic and investigated simulated events in Splunk.</p>
         <h3>Lab observations</h3><p>I identified which services were exposed and reviewed the traffic behind simulated alerts. The goal was to explain each event from the available evidence.</p>
         <h3>What I learned</h3><p>An alert is a starting point. Comparing the time, addresses and ports with the packet capture helps explain what happened.</p>
       </dialog>
     </div>
-    <section id="builds" aria-labelledby="builds-title">
-      <h3 id="builds-title">Public projects</h3>
-      <div class="builds">
-        <article id="phishguard">
-          <div class="sample mailcheck">
-            <div><b>903 / 917</b> phishing emails flagged</div>
-            <div class="meter"></div>
-            <div><b>15 / 6,930</b> false alarms on legitimate emails</div>
-          </div>
-          <h3>PhishGuard · AI SOC phishing detector</h3>
-          <p>I built an email triage tool with Python, Streamlit, TF-IDF and logistic regression. It achieved 98.5% recall and a 0.22% false positive rate on 7,847 archived test emails. Results may differ on newer attacks.</p>
-          <div class="refs"><a href="./demo.html">Try the detector</a><a href="https://github.com/daredevil587/ai-soc-phishing-detector#results">Code &amp; results</a></div>
-        </article>
-        <article id="nexacloud">
-          <div class="sample risk">
-            <b>Misconfigured S3 bucket</b>
-            <div><span>3<small>Likelihood</small></span> × <span>5<small>Impact</small></span> = <span>15<small>High risk</small></span></div>
-          </div>
-          <h3>NexaCloud GRC</h3>
-          <p>I mapped 10 simulated risks to NIST SP 800-53 Rev. 5 controls. My Python scripts rank risks, export CSV and create an Excel register with owners, status and proposed mitigations.</p>
-          <div class="refs"><a href="./risks.html">Explore risk matrix</a><a href="https://github.com/daredevil587/nexacloud-grc-project">Source code</a></div>
-        </article>
-        <article id="generiq">
-          <a href="./img/generiq-prices.webp" class="sample" aria-label="Enlarge GeneriQ price comparison screenshot"><img src="./img/generiq-prices.webp" width="1298" height="780" loading="lazy" alt="GeneriQ comparing prices for one supplement across UK pharmacies"></a>
-          <h3>GeneriQ</h3>
-          <p>I built a medicine price comparison site with Next.js and PostgreSQL. Users can search by active ingredient and compare offers from UK pharmacies.</p>
-          <div class="refs"><a href="./img/generiq-prices.webp">Screenshot</a><a href="https://github.com/daredevil587/generiq">Source code</a></div>
-        </article>
+    <section id="labs" aria-labelledby="labs-label">
+      <h3 id="labs-label">More practical work</h3>
+      <div class="lab-list">
+        <article><h4>Network design</h4><p>I configured six subnets in Cisco Packet Tracer using VLSM, DHCP and RIPv2.</p></article>
+        <article><h4>Vulnerability assessment</h4><p>I reviewed lab findings from Nmap and OpenVAS, checked the supporting evidence and prioritised fixes.</p></article>
+        <article><h4>Payment database</h4><p>I designed a relational database in Microsoft SQL Server and connected it to a VB.NET application.</p></article>
+        <article><h4>Web application security</h4><p>I completed four PortSwigger path traversal labs with Burp Suite, exploring how file path validation affects access.</p></article>
       </div>
-      <a class="textlink source" href="https://github.com/daredevil587/Personal-cyber-security-portfolio-website">Explore this portfolio’s source code <svg><use href="#ne"/></svg></a>
     </section>
   </section>
   <section class="wrap section" id="awards">
@@ -202,13 +242,14 @@
     <article id="coop"><small>October 2026 – present</small><h3>Co-op Food · Customer Team Member</h3>At the Wanstead store in London, I resolve customer queries, coordinate tasks during busy shifts and follow store procedures to escalate issues when needed.</article>
     <article><small>April – October 2026</small><h3>Wingstop · Team Member</h3>At the Stratford branch in London, I coordinated tasks with teammates as demand changed during peak service. I earned Employee of the Month recognition.</article>
     <article><small>April 2025 – April 2026</small><h3>Sides · Team Member</h3>I shared customer service tasks with teammates in London and adjusted priorities to keep orders moving.</article>
-    <article id="development"><h3>Professional development</h3><ul><li>Attended AWS Summit London 2026, exploring identity management and threat detection.</li><li>Completed Cyber Security 101 and Pre Security on TryHackMe, plus labs on Splunk searches and endpoint detection.</li><li>Completed Cisco Python Essentials 1 and 2, three Google cybersecurity courses, the Deloitte Cyber and Data Analytics simulations and the AIG cybersecurity simulation on Forage.</li><li>Working through the TryHackMe SOC Level 1 pathway.</li><li>Preparing for the ISC2 Certified in Cybersecurity exam.</li></ul></article>
+    <article id="development"><h3>Professional development</h3><ul><li>Attended AWS Summit London 2026, exploring identity management and threat detection.</li><li>Completed Cyber Security 101 and <a class="cert" href="https://tryhackme.com/certificate/THM-SBWU2IRKK5">Pre Security</a> on TryHackMe, plus labs on Splunk searches and endpoint detection.</li><li>Completed Cisco Python Essentials 1 and 2, three Google cybersecurity courses, the Deloitte Cyber and Data Analytics simulations and the AIG cybersecurity simulation on Forage.</li><li>Working through the TryHackMe SOC Level 1 pathway.</li><li>Preparing for the ISC2 Certified in Cybersecurity exam.</li></ul></article>
   </div></section>
 </main>
 <footer id="contact"><div class="wrap">
-  <h2>Get in touch<span>.</span></h2><p>I’m open to graduate roles in cyber security, cloud security and technology operations.</p>
+  <small>London, UK · Expected graduation July 2027</small>
+  <h2>Open to graduate roles<span>.</span></h2><p>I’m looking for opportunities in cyber security, cloud security and technology operations.</p>
   <a class="mail" href="mailto:uy913323@gmail.com">uy913323@gmail.com <svg><use href="#ne"/></svg></a>
-  <div class="foot"><a href="https://github.com/daredevil587">GitHub</a><a href="https://www.linkedin.com/in/uttam-yadav-a38200237">LinkedIn</a><a href="./Uttam-Yadav-CV.pdf" download>Download CV</a><a href="#top">Back to top ↑</a></div>
+  <div class="foot"><a href="https://github.com/daredevil587">GitHub</a><a href="https://www.linkedin.com/in/uttam-yadav-a38200237">LinkedIn</a><a href="https://tryhackme.com/p/yadavuttam5788">TryHackMe</a><a href="./Uttam-Yadav-CV.pdf" download>Download CV</a><a href="#top">Back to top ↑</a></div>
 </div></footer>
 <button id="ask" type="button" aria-haspopup="dialog" aria-controls="guide" hidden>
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></svg>
@@ -221,7 +262,7 @@
     <button id="close-guide" type="button" aria-label="Close chat">×</button>
   </div>
   <div class="thread" tabindex="0" aria-label="Conversation">
-    <p class="bubble">Hi! I can answer questions about Uttam’s projects, experience and studies. What would you like to know?</p>
+    <p class="bubble">Hi! I’m a guide to Uttam’s portfolio. Ask about a project, his experience or his studies.</p>
     <div id="conversation" role="log" aria-label="Questions and answers" aria-live="polite"></div>
     <div id="suggestions" aria-label="Suggested questions"></div>
   </div>

@@ -17,7 +17,7 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const routes = { labs: 'skills', certs: 'experience', 'cert-detail': 'experience' };
+const routes = { certs: 'experience', 'cert-detail': 'experience' };
 const legacy = location.hash.match(/^#\/?([\w-]+)/)?.[1];
 if (legacy && (routes[legacy] || location.hash.startsWith('#/'))) {
   location.replace('#' + (routes[legacy] || legacy));

@@ -10,7 +10,13 @@ const suggestions = byId('suggestions');
 let previous = '';
 const initial = ['What has he built?', 'What roles is he looking for?', 'Show me his CV'];
 const followUps = {
-  projects: ['PhishGuard results', 'NexaCloud', 'Dissertation', 'Leadership'],
+  projects: ['PhishGuard results', 'NexaCloud', 'Web Document Tools', 'Other projects', 'University projects'],
+  more: ['DocPrivacy', 'Hey Marta', 'Maze Escape', 'GeneriQ'],
+  documents: ['Does it upload files?', 'Other projects'],
+  marta: ['How do voice commands work?', 'Other projects'],
+  university: ['Dissertation', 'Leadership', 'Practical labs'],
+  labs: ['Network design', 'Payment database', 'Web application security'],
+  risk: ['Cloud security', 'Other projects'],
   phishing: ['How accurate is it?', 'Other projects'],
   mysql: ['How will he test it?', 'Technical skills'],
   work: ['Co-op Food', 'Awards', 'Leadership'],
@@ -46,6 +52,10 @@ function ask(question) {
     link.href = href;
     link.textContent = label;
     if (href.endsWith('.pdf')) link.download = '';
+    if (href.startsWith('https://')) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
     if (href.startsWith('#')) link.addEventListener('click', event => {
       guide.close();
       const target = document.getElementById(href.slice(1));

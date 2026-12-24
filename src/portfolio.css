@@ -188,11 +188,21 @@ figcaption {margin-top:14px;text-align:center;font-size:10px}
   :root {scroll-behavior:auto}
   * {transition:none!important}
 }
-#builds {margin-top:46px}
-#builds-title {font:480 32px/1.15 var(--serif);letter-spacing:-.05em}
+#builds,.builds article,#studies,#labs {scroll-margin-top:30px}
+#studies,#labs-label {font:480 clamp(27px,3.2vw,38px)/1.15 var(--serif);letter-spacing:-.05em;margin:48px 0 24px}
+.lab-list {display:grid;grid-template-columns:1fr 1fr;gap:22px 36px}
+.lab-list article {border-top:1px solid var(--line);padding-top:15px}
+.lab-list h4 {margin:0 0 4px;font-size:18px;letter-spacing:-.02em}
+.lab-list p {font-size:16px;color:var(--muted)}
+.cert {text-decoration:underline;text-underline-offset:3px}
+.player-art {background:#f1e7f2;color:#663665}
+.maze-art {background:#e2efe5;color:#205344}
+.sample svg {height:100%;width:100%;max-width:420px;align-self:center}
+footer small {color:#d7eda8;margin-bottom:18px}
+@media(max-width:720px) {.lab-list{grid-template-columns:1fr}}
 .builds,.honours {display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:23px}
 .builds article,.honours article {border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.builds article {padding:0 22px 23px}
+.builds article {min-width:0;padding:0 22px 23px}
 .builds p,.honours p {font-size:15px;line-height:1.58;color:var(--muted);margin:9px 0 21px}
 .refs {display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:auto;font-weight:650;font-size:14px}
 .refs a {text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
@@ -217,7 +227,7 @@ figcaption {margin-top:14px;text-align:center;font-size:10px}
 .trophy {flex:0 0 95px}
 .trophy svg {display:block;width:100%}
 @media(max-width:1000px) {
-  .builds {gap:14px}
+  .builds {gap:14px;grid-template-columns:1fr 1fr}
   .builds article {padding:0 15px 20px}
   .sample {margin-inline:-15px}
   .mailcheck {padding-inline:14px}
@@ -226,7 +236,7 @@ figcaption {margin-top:14px;text-align:center;font-size:10px}
   .trophy {flex-basis:65px}
 }
 @media(max-width:820px) {
-  .builds,.honours {grid-template-columns:1fr}
+  .honours {grid-template-columns:1fr}
   .builds article {padding:0 24px 24px}
   .sample {margin-inline:-24px}
   .sample img {object-position:left 30%}
@@ -250,3 +260,5 @@ figcaption {margin-top:14px;text-align:center;font-size:10px}
   .trials a {padding:10px 9px;font-size:12px}
   .trials svg {width:15px;height:15px}
 }
+
+@media(max-width:690px) {.builds {grid-template-columns:1fr}}
