@@ -1,12 +1,14 @@
 # Uttam Yadav's portfolio
 
-**[Open the site](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/)**
+[![Uttam Yadav’s cybersecurity portfolio](public/img/share.png)](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/)
+
+**[Explore my projects](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/#projects) · [Ask about my work](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/#ask) · [Download my CV](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/Uttam-Yadav-CV.pdf)**
 
 Four case studies cover database recovery, Linux administration, Windows networking and monitoring. The diagrams illustrate workflows. The MySQL dissertation is in progress.
 
-The [phishing detector](./demo.html) highlights evidence and explains the score for a sample or a custom email. It processes the text locally in the browser.
+The [phishing detector](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/demo.html) highlights evidence and explains the score for a sample or a custom email. It processes the text locally in the browser.
 
-The [interactive risk matrix](./risks.html) explores a snapshot of the ten scenarios in [NexaCloud](https://github.com/daredevil587/nexacloud-grc-project/blob/main/risk_register_output.csv). The sliders run locally and leave the original scores unchanged. The tests compare each entry in `src/register.json` with the scoring bands in `src/rating.js`.
+The [interactive risk matrix](https://daredevil587.github.io/Personal-cyber-security-portfolio-website/risks.html) explores a snapshot of the ten scenarios in [NexaCloud](https://github.com/daredevil587/nexacloud-grc-project/blob/main/risk_register_output.csv). The sliders run locally and leave the original scores unchanged. The tests compare each entry in `src/register.json` with the scoring bands in `src/rating.js`.
 
 ## How it is built
 
@@ -34,7 +36,7 @@ Use Node.js 22.12+ or 24 and npm.
 ```bash
 npm ci
 npm run dev       # work on the site
-npm test          # check the detector
+npm test          # check the detector, risk register and guide
 npm run deploy    # test, build and publish to GitHub Pages
 ```
 
