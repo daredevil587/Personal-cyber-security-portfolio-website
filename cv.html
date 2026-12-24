@@ -1,120 +1,115 @@
 <!doctype html>
-<html lang="en-GB">
-<head>
+<html lang="en-GB"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uttam Yadav CV</title>
-<link rel="canonical" href="./Uttam-Yadav-CV.pdf">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uttam Yadav | Cybersecurity &amp; Networks CV</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font: 10.5pt/1.4 Arial, "Liberation Sans", Helvetica, sans-serif; color: #17211f; max-width: 820px; margin: 0 auto; padding: 32px; }
-  a { color: inherit; }
-  h1 { font-size: 24pt; line-height: 1.1; color: #10302a; }
-  .role { font-size: 12pt; margin-top: 3pt; }
-  .contact { margin-top: 5pt; }
-  .contact a { margin-right: 12pt; white-space: nowrap; }
-  h2 { font-size: 13pt; color: #10302a; border-bottom: 1.5pt solid #f5b21a; padding-bottom: 2pt; margin: 13pt 0 6pt; break-after: avoid; }
-  .entry { margin-bottom: 8pt; break-inside: avoid; }
-  .head { display: flex; justify-content: space-between; gap: 12pt; }
-  .head b { font-size: 11pt; }
-  .head span { white-space: nowrap; color: #43544f; }
-  .sub { color: #43544f; }
-  ul { margin: 2pt 0 0 14pt; }
-  li { margin-top: 1.5pt; }
-  .skills { break-inside: avoid; display: grid; grid-template-columns: 100pt 1fr; gap: 2.5pt 8pt; }
-  .skills dt { font-weight: bold; }
-  @page { size: A4; margin: 14mm 15mm; }
-  @media print { body { padding: 0; max-width: none; } }
-  @media (max-width: 600px) { .head, .skills { display: block; } .skills dd { margin-bottom: 5pt; } }
-</style>
-</head>
+@page {size:A4;margin:0}
+* {box-sizing:border-box}
+body {margin:0;background:#edf1ee;font:10.9pt/1.32 Arial,Helvetica,sans-serif;color:#192c2b}
+section {display:flex;flex-direction:column;background:white;max-width:210mm;min-height:296.5mm;margin:18px auto;padding:14mm 17mm 10mm}
+h1,h2,h3,ul,p {margin:0}
+h1 {font-size:28pt;letter-spacing:1pt;color:#123f35;line-height:1.14}
+h2 {margin:14pt 0 5pt;font-size:11.4pt;text-transform:uppercase;letter-spacing:1.2pt;color:#175b49;border-bottom:1pt solid #93b5aa;padding-bottom:3pt}
+h3 {font-size:11.6pt;margin:8pt 0 1pt;line-height:1.25}
+h2+h3 {margin-top:2pt}
+p+p {margin-top:3pt}
+ul {padding-left:14pt;margin-top:3pt}
+li+li {margin-top:2pt}
+li::marker {color:#175b49}
+a {color:#154f3e;text-underline-offset:2px}
+header {font-size:10.5pt}
+header p {margin-top:4pt}
+.meta {font-size:10.3pt;color:#38584f}
+.repo {margin:3pt 0 1pt;font-size:9.8pt}
+.cont,footer {font-size:9.5pt;font-weight:bold;color:#36584d;display:flex;justify-content:space-between;gap:12px}
+.cont a {text-transform:none;letter-spacing:0}
+.cont {letter-spacing:.55pt;text-transform:uppercase}
+footer {margin-top:auto;padding-top:12pt;font-weight:normal}
+footer span {border-top:1px solid #bdd1ca;padding-top:6pt}
+footer span:first-child {flex:1}
+.work h3 {font-size:11pt}
+.work h3 span {font-weight:normal;color:#38584f;font-size:10pt;float:right}
+.work p {margin-top:3pt}
+@media print {body{background:white}section {margin:0;break-after:page}section:last-child{break-after:auto}}
+@media screen and (max-width:760px) {section{padding:24px 18px;min-height:0;margin:0 auto 12px}a{overflow-wrap:anywhere}.work h3 span{display:block;float:none;margin-bottom:2pt}.cont,footer{flex-wrap:wrap}}
+</style></head>
 <body>
-<header>
-  <h1>Uttam Yadav</h1>
-  <p class="role">Final-year Cyber Security and Networks student, graduating July 2027</p>
-  <p class="contact">London, UK &nbsp; 07771 844 582 &nbsp; <a href="mailto:yadavuttam5788@gmail.com">yadavuttam5788@gmail.com</a><br>
-  <a href="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/">Portfolio with live demo</a> <a href="https://github.com/daredevil587">github.com/daredevil587</a> <a href="https://www.linkedin.com/in/uttam-yadav-a38200237">linkedin.com/in/uttam-yadav-a38200237</a></p>
-</header>
-
+<section>
+<header><h1>UTTAM YADAV</h1>
+<p>London, UK · <a href="mailto:uy913323@gmail.com">uy913323@gmail.com</a> · <a href="https://daredevil587.github.io/Personal-cyber-security-portfolio-website/">Portfolio</a></p>
+<p><a href="https://www.linkedin.com/in/uttam-yadav-a38200237">linkedin.com/in/uttam-yadav-a38200237</a> · <a href="https://github.com/daredevil587">github.com/daredevil587</a></p></header>
 <h2>Profile</h2>
-<p>Cyber security student who builds and tests software. Practical experience in Python, TypeScript and SQL projects, security monitoring, vulnerability assessment, networking, and Windows and Linux administration, alongside customer-facing work in busy restaurants. Looking for a graduate role or internship in cyber security or software engineering.</p>
-
-<h2>Projects</h2>
-<div class="entry">
-  <div class="head"><b>Phishing detector</b><span>Python, scikit-learn, Streamlit, JavaScript</span></div>
-  <ul>
-    <li>Scores emails from 0 to 100 by combining explainable rules with a model trained on 31,388 real emails, and lists the reasons for every score.</li>
-    <li>Flagged 903 of 917 phishing emails in a separate test set, with 15 false alarms across 6,930 legitimate emails.</li>
-    <li>Covered by automated tests on GitHub, with a browser version on the portfolio site.</li>
-  </ul>
-</div>
-<div class="entry">
-  <div class="head"><b>GeneriQ, medicine price comparison</b><span>Next.js, TypeScript, PostgreSQL, Cloudflare D1</span></div>
-  <ul>
-    <li>Searches 38,924 UK medicines and health products, and compares retail prices, NHS prescription charges and cheaper generics.</li>
-    <li>Improved data quality by merging duplicate pharmacies, correcting ingredient matching and excluding unverified prices.</li>
-  </ul>
-</div>
-<div class="entry">
-  <div class="head"><b>DocPrivacy Tools</b><span>Astro, React, TypeScript, pdf-lib</span></div>
-  <ul>
-    <li>Sixteen PDF and image tools that run in the browser, so documents are never uploaded to a server.</li>
-    <li>Redaction flattens each affected page into an image, so hidden text cannot be copied back out.</li>
-  </ul>
-</div>
-<div class="entry">
-  <div class="head"><b>NexaCloud risk register</b><span>Python, NIST SP 800-53</span></div>
-  <ul><li>Scores ten cloud security risks for a fictional company, maps them to controls, and exports CSV and Excel reports.</li></ul>
-</div>
-
-<h2>Security and infrastructure labs</h2>
-<ul>
-  <li>Built a Windows Server network in VMware with Active Directory, DNS, DHCP and user permissions.</li>
-  <li>Investigated events in Splunk, analysed packet captures in Wireshark and Tshark, and wrote Snort detection rules.</li>
-  <li>Scanned hosts with Nmap and OpenVAS, checked the evidence behind findings, and ranked what to fix first.</li>
-  <li>Solved four PortSwigger path traversal labs with Burp Suite.</li>
-</ul>
-
-<h2>Skills</h2>
-<dl class="skills">
-  <dt>Development</dt><dd>Python, TypeScript, JavaScript, SQL, Bash, PowerShell, React, Next.js, Astro, Node.js, Git</dd>
-  <dt>Security</dt><dd>Splunk, Wireshark, Tshark, Snort, Nmap, OpenVAS, Burp Suite, phishing analysis, incident response</dd>
-  <dt>Infrastructure</dt><dd>Windows Server 2019/2022, Active Directory, Linux, VMware, Docker fundamentals</dd>
-  <dt>Networking</dt><dd>TCP/IP, DNS, DHCP, VLANs, VLSM, routing, switching, firewalls</dd>
-  <dt>Data and cloud</dt><dd>PostgreSQL, SQL Server, Cloudflare, AWS fundamentals, NIST SP 800-53</dd>
-</dl>
-
-<h2>Experience</h2>
-<div class="entry">
-  <div class="head"><b>Team Member, Wingstop</b><span>April 2026 to present</span></div>
-  <p class="sub">London</p>
-  <ul>
-    <li>Prioritise multiple requests, resolve operational issues and keep orders accurate in a high-volume restaurant.</li>
-    <li>Named Employee of the Month for reliability and teamwork.</li>
-  </ul>
-</div>
-<div class="entry">
-  <div class="head"><b>Crew Member, Sides</b><span>April 2025 to April 2026</span></div>
-  <p class="sub">London</p>
-  <ul>
-    <li>Kept 60 to 80 daily orders accurate, and contributed to process changes that cut average waiting times by 10 to 15%.</li>
-    <li>Worked 20 hours a week alongside full-time study, in a team of 8 to 12 people.</li>
-  </ul>
-</div>
-
+<p>Final-year Cybersecurity &amp; Networks student at the University of East London with a Year 2 average of 83.13%. I build tools for phishing detection and risk assessment, automate Linux administration and configure Windows Server services. My dissertation explores MySQL security and data recovery. I’m seeking a graduate role in cyber security, cloud security or technology operations where I can apply my technical skills and the teamwork I’ve developed in customer-facing roles.</p>
 <h2>Education</h2>
-<div class="entry">
-  <div class="head"><b>BSc (Hons) Cyber Security and Networks, University of East London</b><span>January 2025 to July 2027</span></div>
-  <p>Modules include Cybersecurity, Systems Administration, Data Communications and Networks, Database Systems, Enterprise Architecture and Cloud Computing, Business Continuity, and Project Management.</p>
-</div>
-
-<h2>Awards and courses</h2>
+<h3>BSc (Hons) Cybersecurity &amp; Networks</h3>
+<p class="meta">University of East London · January 2025 – expected July 2027</p>
 <ul>
-  <li>Award of Excellence, idea pitching, UEL Computing Society AI Build-a-Thon, April 2026</li>
-  <li>TryHackMe Pre Security certificate, with more than 80 practice rooms completed</li>
-  <li>Cisco Python Essentials 1 and 2</li>
-  <li>Forage job simulations: Deloitte Cyber, Deloitte Data Analytics, AIG Shields Up, JPMorgan Investment Banking</li>
-  <li>In progress: ISC2 Certified in Cybersecurity, Google Cybersecurity Professional Certificate</li>
+<li><b>Year 2 average 83.13%</b> (first-class standard) · Year 1 average 77%.</li>
+<li>Database Systems 90%, Systems Administration 83%, Data Communications &amp; Networks 80%.</li>
+<li>Current modules include Enterprise Architecture &amp; Cloud, Business Continuity and Project Management.</li>
 </ul>
-</body>
-</html>
+<h2>Selected technical projects</h2>
+<h3>AI SOC Phishing Detector (PhishGuard)</h3>
+<p class="meta">Personal project · Python, Streamlit, TF-IDF and logistic regression</p>
+<ul>
+<li>Built an email triage tool that combines rules and a trained text model. Added risk scores, explanations, a review queue and CSV reports.</li>
+<li>Measured <b>98.5% phishing recall</b> and a <b>0.22% false positive rate</b> on 7,847 archived emails held out of training. Documented how dataset age and unfamiliar phishing techniques limit the results.</li>
+</ul>
+<p class="repo"><a href="https://github.com/daredevil587/ai-soc-phishing-detector">github.com/daredevil587/ai-soc-phishing-detector</a></p>
+<h3>MySQL Security and Data Recovery System</h3>
+<p class="meta">Final-year dissertation · In progress</p>
+<ul>
+<li>Designing a Python SQL proxy that combines fixed rules and a Random Forest classifier. Planned features include transactional archiving, authorised restoration and audit logging.</li>
+<li>Planning tests for precision, recall, false positives, restoration correctness, rollback handling and request latency.</li>
+</ul>
+<h3>NexaCloud GRC Risk Register</h3>
+<p class="meta">Personal learning project · Python, CSV and Excel</p>
+<ul>
+<li>Mapped 10 risks in a simulated organisation to NIST SP 800-53 Rev. 5 controls, including cloud misconfiguration, ransomware and third-party risks.</li>
+<li>Automated scoring by likelihood and impact, prioritised risks and exported the results to CSV. Generated a formatted Excel register with owners, status and proposed mitigations.</li>
+</ul>
+<p class="repo"><a href="https://github.com/daredevil587/nexacloud-grc-project">github.com/daredevil587/nexacloud-grc-project</a></p>
+<h3><a href="https://github.com/daredevil587/web-document-tools">DocPrivacy Tools</a> · Web document and image tools</h3>
+<p>Built 16 browser-based tools with Astro and React, including PDF redaction, metadata removal and OCR. Files stay on the user’s device during processing.</p>
+<footer><span>Uttam Yadav · Cybersecurity &amp; Networks</span><span>1 / 2</span></footer>
+</section>
+<section>
+<div class="cont"><span>Uttam Yadav</span><a href="mailto:uy913323@gmail.com">uy913323@gmail.com</a></div>
+<h2>Technical skills</h2>
+<p><b>Programming and data</b> · Python, Bash, PowerShell, SQL and MySQL.</p>
+<p><b>Systems</b> · Windows Server 2019, Windows, Ubuntu/Linux, VMware and Docker.</p>
+<p><b>Networking</b> · TCP/IP, DNS, DHCP, subnetting, Wireshark and Nmap.</p>
+<p><b>Security</b> · Splunk SPL, Snort IDS, phishing analysis, access controls and NIST SP 800-53 mapping.</p>
+<h2>Practical labs and leadership</h2>
+<h3>Windows Server and Linux Administration</h3>
+<p class="meta">University projects and labs</p>
+<ul>
+<li>Configured DHCP and DNS on Windows Server 2019 in VMware. Verified that a Windows 10 client received an IP address and used nslookup to check DNS resolution.</li>
+<li>Built a menu-driven Bash tool to create, update and delete Linux accounts, reset passwords and create users in bulk.</li>
+</ul>
+<h3>Network Monitoring and Security Analysis</h3>
+<p>Inspected lab traffic and exposed services with Wireshark and Nmap. Investigated simulated security alerts using Splunk SPL and Snort IDS.</p>
+<h3>Generic Medicine Nepal</h3>
+<p class="meta">Project Manager · Three-person university team · In progress</p>
+<p>Planning a medicine comparison platform. Developing a work breakdown structure, mapping task dependencies and preparing resource and communication plans and a risk register.</p>
+<h3>UEL AI Build-a-Thon · First place in the idea-pitching track</h3>
+<p>Won the Award of Excellence with my teammate for <a href="https://github.com/daredevil587/Maze-Escape">Maze Escape</a>, an adaptive game, in April 2026.</p>
+<div class="work">
+<h2>Work experience</h2>
+<h3><span>October 2026 – present</span>Customer Team Member · Co-op Food</h3>
+<p class="meta">Wanstead, London</p>
+<p>Resolve customer queries, follow store procedures, coordinate tasks during busy shifts and escalate issues when further support is needed.</p>
+<h3><span>April 2026 – October 2026</span>Team Member · Wingstop</h3>
+<p class="meta">Stratford, London</p>
+<p>Coordinated tasks during peak service and earned Employee of the Month recognition.</p>
+<h3><span>April 2025 – April 2026</span>Team Member · Sides</h3>
+<p class="meta">London</p>
+<p>Adapted to changing customer needs and shared tasks with colleagues to keep orders moving.</p>
+</div>
+<h2>Professional development</h2>
+<p><b>Completed</b> · Deloitte Cyber and Data Analytics job simulations through Forage.</p>
+<p><b>In progress</b> · TryHackMe SOC Level 1 pathway and ISC2 Certified in Cybersecurity exam preparation.</p>
+<p><b>Languages</b> · English, Nepali, Hindi and Bhojpuri.</p>
+<footer><span>Uttam Yadav · Cybersecurity &amp; Networks</span><span>2 / 2</span></footer>
+</section></body></html>
